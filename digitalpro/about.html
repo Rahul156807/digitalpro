@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us - DigitalPro Marketing</title>
+  <link rel="stylesheet" href="https://use.typekit.net/yjp3aho.css">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            'sofia': ['sofia-pro', 'sans-serif'],
+          },
+          colors: {
+            primary: '#6366f1',
+            secondary: '#8b5cf6',
+            accent: '#06b6d4',
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="font-sofia bg-white">
+  <div id="navbar-container" data-source="components/navbar.html"></div>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="relative py-20 lg:py-32 bg-gradient-to-br from-primary/10 via-secondary/5 to-accent/10" data-id="about-hero">
+      <div class="container mx-auto px-6 lg:px-8">
+        <div class="max-w-4xl mx-auto text-center">
+          <h1 class="text-4xl lg:text-6xl font-bold text-gray-900 mb-6" data-id="about-hero-title">
+            We're Passionate About 
+            <span class="text-transparent bg-clip-text bg-gradient-to-r from-primary to-secondary">
+              Your Success
+            </span>
+          </h1>
+          <p class="text-xl text-gray-600 mb-8 leading-relaxed" data-id="about-hero-description">
+            Founded with a mission to help businesses thrive in the digital age, we combine creativity, 
+            strategy, and cutting-edge technology to deliver exceptional results.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Our Story Section -->
+    <section class="py-20 bg-white" data-id="our-story-section">
+      <div class="container mx-auto px-6 lg:px-8">
+        <div class="grid lg:grid-cols-2 gap-16 items-center">
+          <div data-id="story-content">
+            <h2 class="text-3xl lg:text-4xl font-bold text-gray-900 mb-6" data-id="story-title">
+              Our Story
+            </h2>
+            <div class="prose prose-lg text-gray-600" data-id="story-text">
+              <p class="mb-4">
+                Started in 2018 by a team of digital marketing enthusiasts, DigitalPro Marketing was born 
+                from a simple belief: every business deserves to succeed online.
+              </p>
+              <p class="mb-4">
+                We've grown from a small startup to a full-service digital agency, helping over 500+ 
+                businesses achieve their online goals. Our approach combines data-driven strategies 
+                with creative solutions that resonate with your audience.
+              </p>
+              <p>
+                Today, we're proud to be a trusted partner for businesses of all sizes, from startups 
+                to Fortune 500 companies, helping them navigate the complex digital landscape.
+              </p>
+            </div>
+          </div>
+          <div class="relative" data-id="story-image">
+            <img 
+              src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=800&h=600" 
+              alt="Team collaboration" 
+              class="rounded-2xl shadow-2xl"
+              data-id="story-img"
+            >
+            <div class="absolute -bottom-6 -right-6 bg-primary text-white p-6 rounded-2xl shadow-lg" data-id="story-stats">
+              <div class="text-3xl font-bold" data-id="clients-count">500+</div>
+              <div class="text-sm opacity-90" data-id="clients-label">Happy Clients</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Values Section -->
+    <section class="py-20 bg-gray-50" data-id="values-section">
+      <div class="container mx-auto px-6 lg:px-8">
+        <div class="text-center mb-16" data-id="values-header">
+          <h2 class="text-3xl lg:text-4xl font-bold text-gray-900 mb-4" data-id="values-title">
+            Our Core Values
+          </h2>
+          <p class="text-xl text-gray-600 max-w-3xl mx-auto" data-id="values-subtitle">
+            These principles guide everything we do and shape how we work with our clients
+          </p>
+        </div>
+
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8" data-id="values-grid">
+          <div class="bg-white p-8 rounded-2xl shadow-lg hover:shadow-xl transition-shadow duration-300" data-id="value-innovation">
+            <div class="w-16 h-16 bg-primary/10 rounded-2xl flex items-center justify-center mb-6" data-id="innovation-icon-bg">
+              <i data-lucide="lightbulb" class="w-8 h-8 text-primary" data-id="innovation-icon"></i>
+            </div>
+            <h3 class="text-xl font-bold text-gray-900 mb-4" data-id="innovation-title">Innovation</h3>
+            <p class="text-gray-600" data-id="innovation-text">
+              We stay ahead of digital trends, constantly exploring new technologies and strategies to keep our clients competitive.
+            </p>
+          </div>
+
+          <div class="bg-white p-8 rounded-2xl shadow-lg hover:shadow-xl transition-shadow duration-300" data-id="value-transparency">
+            <div class="w-16 h-16 bg-secondary/10 rounded-2xl flex items-center justify-center mb-6" data-id="transparency-icon-bg">
+              <i data-lucide="eye" class="w-8 h-8 text-secondary" data-id="transparency-icon"></i>
+            </div>
+            <h3 class="text-xl font-bold text-gray-900 mb-4" data-id="transparency-title">Transparency</h3>
+            <p class="text-gray-600" data-id="transparency-text">
+              Clear communication, honest reporting, and full visibility into our processes and results.
+            </p>
+          </div>
+
+          <div class="bg-white p-8 rounded-2xl shadow-lg hover:shadow-xl transition-shadow duration-300" data-id="value-results">
+            <div class="w-16 h-16 bg-accent/10 rounded-2xl flex items-center justify-center mb-6" data-id="results-icon-bg">
+              <i data-lucide="target" class="w-8 h-8 text-accent" data-id="results-icon"></i>
+            </div>
+            <h3 class="text-xl font-bold text-gray-900 mb-4" data-id="results-title">Results-Driven</h3>
+            <p class="text-gray-600" data-id="results-text">
+              Every strategy we implement is designed to deliver measurable results that impact your bottom line.
+            </p>
+          </div>
+
+          <div class="bg-white p-8 rounded-2xl shadow-lg hover:shadow-xl transition-shadow duration-300" data-id="value-partnership">
+            <div class="w-16 h-16 bg-primary/10 rounded-2xl flex items-center justify-center mb-6" data-id="partnership-icon-bg">
+              <i data-lucide="handshake" class="w-8 h-8 text-primary" data-id="partnership-icon"></i>
+            </div>
+            <h3 class="text-xl font-bold text-gray-900 mb-4" data-id="partnership-title">Partnership</h3>
+            <p class="text-gray-600" data-id="partnership-text">
+              We see ourselves as an extension of your team, working collaboratively to achieve your goals.
+            </p>
+          </div>
+
+          <div class="bg-white p-8 rounded-2xl shadow-lg hover:shadow-xl transition-shadow duration-300" data-id="value-excellence">
+            <div class="w-16 h-16 bg-secondary/10 rounded-2xl flex items-center justify-center mb-6" data-id="excellence-icon-bg">
+              <i data-lucide="award" class="w-8 h-8 text-secondary" data-id="excellence-icon"></i>
+            </div>
+            <h3 class="text-xl font-bold text-gray-900 mb-4" data-id="excellence-title">Excellence</h3>
+            <p class="text-gray-600" data-id="excellence-text">
+              We maintain the highest standards in everything we do, from strategy to execution and beyond.
+            </p>
+          </div>
+
+          <div class="bg-white p-8 rounded-2xl shadow-lg hover:shadow-xl transition-shadow duration-300" data-id="value-growth">
+            <div class="w-16 h-16 bg-accent/10 rounded-2xl flex items-center justify-center mb-6" data-id="growth-icon-bg">
+              <i data-lucide="trending-up" class="w-8 h-8 text-accent" data-id="growth-icon"></i>
+            </div>
+            <h3 class="text-xl font-bold text-gray-900 mb-4" data-id="growth-title">Growth Mindset</h3>
+            <p class="text-gray-600" data-id="growth-text">
+              Continuous learning and improvement drive us to deliver better results for our clients every day.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Team Section -->
+    <section class="py-20 bg-white" data-id="team-section">
+      <div class="container mx-auto px-6 lg:px-8">
+        <div class="text-center mb-16" data-id="team-header">
+          <h2 class="text-3xl lg:text-4xl font-bold text-gray-900 mb-4" data-id="team-title">
+            Meet Our Expert Team
+          </h2>
+          <p class="text-xl text-gray-600 max-w-3xl mx-auto" data-id="team-subtitle">
+            Passionate professionals dedicated to your digital success
+          </p>
+        </div>
+
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8" data-id="team-grid">
+          <div class="group text-center" data-id="team-member-1">
+            <div class="relative mb-6 overflow-hidden rounded-2xl" data-id="member1-image-container">
+              <img 
+                src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=400&h=400" 
+                alt="John Smith - CEO" 
+                class="w-full h-80 object-cover transition-transform duration-300 group-hover:scale-105"
+                data-id="member1-image"
+              >
+              <div class="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300" data-id="member1-overlay"></div>
+            </div>
+            <h3 class="text-xl font-bold text-gray-900 mb-2" data-id="member1-name">John Smith</h3>
+            <p class="text-primary font-medium mb-3" data-id="member1-role">CEO & Founder</p>
+            <p class="text-gray-600 text-sm" data-id="member1-bio">
+              10+ years in digital marketing with expertise in strategy and business development.
+            </p>
+          </div>
+
+          <div class="group text-center" data-id="team-member-2">
+            <div class="relative mb-6 overflow-hidden rounded-2xl" data-id="member2-image-container">
+              <img 
+                src="https://images.unsplash.com/photo-1494790108755-2616b612b786?auto=format&fit=crop&w=400&h=400" 
+                alt="Sarah Johnson - Creative Director" 
+                class="w-full h-80 object-cover transition-transform duration-300 group-hover:scale-105"
+                data-id="member2-image"
+              >
+              <div class="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300" data-id="member2-overlay"></div>
+            </div>
+            <h3 class="text-xl font-bold text-gray-900 mb-2" data-id="member2-name">Sarah Johnson</h3>
+            <p class="text-secondary font-medium mb-3" data-id="member2-role">Creative Director</p>
+            <p class="text-gray-600 text-sm" data-id="member2-bio">
+              Award-winning designer with a passion for creating compelling brand experiences.
+            </p>
+          </div>
+
+          <div class="group text-center" data-id="team-member-3">
+            <div class="relative mb-6 overflow-hidden rounded-2xl" data-id="member3-image-container">
+              <img 
+                src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&w=400&h=400" 
+                alt="Mike Chen - Technical Director" 
+                class="w-full h-80 object-cover transition-transform duration-300 group-hover:scale-105"
+                data-id="member3-image"
+              >
+              <div class="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300" data-id="member3-overlay"></div>
+            </div>
+            <h3 class="text-xl font-bold text-gray-900 mb-2" data-id="member3-name">Mike Chen</h3>
+            <p class="text-accent font-medium mb-3" data-id="member3-role">Technical Director</p>
+            <p class="text-gray-600 text-sm" data-id="member3-bio">
+              Full-stack developer specializing in performance optimization and user experience.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-20 bg-gradient-to-r from-primary to-secondary" data-id="about-cta">
+      <div class="container mx-auto px-6 lg:px-8 text-center">
+        <h2 class="text-3xl lg:text-4xl font-bold text-white mb-6" data-id="cta-title">
+          Ready to Work Together?
+        </h2>
+        <p class="text-xl text-white/90 mb-8 max-w-2xl mx-auto" data-id="cta-subtitle">
+          Let's discuss how we can help your business achieve its digital marketing goals.
+        </p>
+        <a 
+          href="contact.html" 
+          class="inline-flex items-center px-8 py-4 bg-white text-primary font-semibold rounded-2xl hover:bg-gray-50 transition-colors duration-300"
+          data-id="cta-button"
+        >
+          Get Started Today
+          <i data-lucide="arrow-right" class="ml-2 w-5 h-5" data-id="cta-arrow"></i>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <div id="footer-container" data-source="components/footer.html"></div>
+
+  <script type="module">
+    import { loadComponent } from './scripts/components/loader.js';
+    import { initializeAnimations } from './scripts/animations.js';
+    
+    // Load shared components
+    await loadComponent('#navbar-container');
+    await loadComponent('#footer-container');
+    
+    // Initialize icons and animations
+    lucide.createIcons();
+    initializeAnimations();
+  </script>
+</body>
+</html>

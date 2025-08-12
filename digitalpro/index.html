@@ -1,0 +1,1038 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DigitalPro Marketing - Transform Your Digital Presence</title>
+  <meta name="description" content="Leading digital marketing agency specializing in SEO, PPC, social media, and web design. Drive growth with data-driven strategies.">
+  <link rel="stylesheet" href="https://use.typekit.net/yjp3aho.css">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            'sofia': ['sofia-pro', 'sans-serif'],
+          },
+          colors: {
+            primary: {
+              50: '#f0f9ff',
+              100: '#e0f2fe',
+              500: '#3b82f6',
+              600: '#2563eb',
+              700: '#1d4ed8',
+            },
+            secondary: {
+              50: '#fdf4ff',
+              100: '#fae8ff',
+              500: '#a855f7',
+              600: '#9333ea',
+              700: '#7c3aed',
+            },
+            accent: {
+              50: '#ecfeff',
+              100: '#cffafe',
+              500: '#06b6d4',
+              600: '#0891b2',
+              700: '#0e7490',
+            }
+          },
+          animation: {
+            'fade-in': 'fadeIn 0.5s ease-in-out',
+            'slide-up': 'slideUp 0.6s ease-out',
+            'bounce-slow': 'bounce 2s infinite',
+            'pulse-slow': 'pulse 3s infinite',
+            'float': 'float 6s ease-in-out infinite',
+            'glow': 'glow 2s ease-in-out infinite alternate',
+          },
+          keyframes: {
+            fadeIn: {
+              '0%': { opacity: '0' },
+              '100%': { opacity: '1' },
+            },
+            slideUp: {
+              '0%': { transform: 'translateY(30px)', opacity: '0' },
+              '100%': { transform: 'translateY(0)', opacity: '1' },
+            },
+            float: {
+              '0%, 100%': { transform: 'translateY(0px)' },
+              '50%': { transform: 'translateY(-20px)' },
+            },
+            glow: {
+              '0%': { boxShadow: '0 0 5px #3b82f6, 0 0 10px #3b82f6, 0 0 15px #3b82f6' },
+              '100%': { boxShadow: '0 0 10px #a855f7, 0 0 20px #a855f7, 0 0 30px #a855f7' },
+            }
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="font-sofia bg-white overflow-x-hidden">
+  <!-- Loading Screen -->
+  <div id="loading-screen" class="fixed inset-0 z-50 bg-gradient-to-br from-primary-500 to-secondary-500 flex items-center justify-center" data-id="loading-screen">
+    <div class="text-center" data-id="loading-content">
+      <div class="w-20 h-20 border-4 border-white/30 border-t-white rounded-full animate-spin mx-auto mb-6" data-id="loading-spinner"></div>
+      <div class="text-white mb-4" data-id="loading-logo">
+        <div class="text-3xl font-bold mb-2" data-id="loading-brand">DigitalPro</div>
+        <div class="text-white/80" data-id="loading-tagline">Transforming Digital Experiences</div>
+      </div>
+      <div class="w-64 h-2 bg-white/20 rounded-full mx-auto" data-id="loading-bar-bg">
+        <div id="loading-bar" class="h-full bg-white rounded-full transition-all duration-1000" style="width: 0%" data-id="loading-bar"></div>
+      </div>
+    </div>
+  </div>
+
+  <div id="navbar-container" data-source="components/navbar.html"></div>
+
+  <main>
+    <!-- Hero Section with Enhanced Visuals -->
+    <section class="relative min-h-screen flex items-center justify-center overflow-hidden" data-id="hero-section">
+      <!-- Dynamic Background -->
+      <div class="absolute inset-0 bg-gradient-to-br from-primary-50 via-white to-secondary-50" data-id="hero-bg"></div>
+      
+      <!-- Animated Geometric Shapes -->
+      <div class="absolute inset-0 pointer-events-none" data-id="hero-shapes">
+        <div class="absolute top-20 left-10 w-32 h-32 bg-gradient-to-br from-primary-400/20 to-secondary-400/20 rounded-full blur-xl animate-float" data-id="shape-1"></div>
+        <div class="absolute top-1/3 right-20 w-48 h-48 bg-gradient-to-br from-secondary-400/15 to-accent-400/15 rounded-full blur-2xl animate-pulse-slow" data-id="shape-2"></div>
+        <div class="absolute bottom-1/4 left-1/4 w-24 h-24 bg-gradient-to-br from-accent-400/25 to-primary-400/25 rounded-full blur-lg animate-bounce-slow" data-id="shape-3"></div>
+        <div class="absolute bottom-40 right-1/3 w-36 h-36 bg-gradient-to-br from-primary-300/20 to-secondary-300/20 rounded-full blur-xl animate-float" data-id="shape-4"></div>
+      </div>
+
+      <!-- Grid Pattern -->
+      <div class="absolute inset-0 opacity-5" data-id="hero-pattern">
+        <svg class="w-full h-full" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+          <defs>
+            <pattern id="grid" width="10" height="10" patternUnits="userSpaceOnUse">
+              <path d="M 10 0 L 0 0 0 10" fill="none" stroke="currentColor" stroke-width="0.5"/>
+            </pattern>
+          </defs>
+          <rect width="100%" height="100%" fill="url(#grid)" />
+        </svg>
+      </div>
+
+      <div class="container mx-auto px-6 lg:px-8 relative z-10">
+        <div class="max-w-7xl mx-auto">
+          <div class="grid lg:grid-cols-2 gap-16 items-center">
+            <!-- Left Content -->
+            <div class="text-center lg:text-left" data-id="hero-content">
+              <div class="inline-flex items-center px-6 py-3 bg-gradient-to-r from-primary-100 to-secondary-100 text-primary-700 rounded-full text-sm font-semibold mb-8 animate-glow" data-id="hero-badge">
+                <i data-lucide="trending-up" class="w-5 h-5 mr-2" data-id="hero-badge-icon"></i>
+                #1 Digital Marketing Agency - Trusted by 500+ Companies
+              </div>
+              
+              <h1 class="text-5xl md:text-6xl lg:text-8xl font-bold text-gray-900 mb-8 leading-tight" data-id="hero-title">
+                Transform Your
+                <span class="text-transparent bg-clip-text bg-gradient-to-r from-primary-500 via-secondary-500 to-accent-500 animate-pulse block mt-2" data-id="hero-title-gradient">
+                  Digital Success
+                </span>
+              </h1>
+              
+              <p class="text-xl md:text-2xl text-gray-600 mb-10 leading-relaxed max-w-2xl mx-auto lg:mx-0" data-id="hero-description">
+                We drive explosive growth through data-driven digital marketing strategies that deliver 
+                <span class="font-bold text-transparent bg-clip-text bg-gradient-to-r from-primary-500 to-secondary-500">measurable results</span> 
+                and transform businesses into industry leaders.
+              </p>
+              
+              <div class="flex flex-col sm:flex-row gap-6 justify-center lg:justify-start mb-12" data-id="hero-buttons">
+                <button class="group relative px-10 py-5 bg-gradient-to-r from-primary-500 to-secondary-500 text-white font-bold text-lg rounded-2xl hover:shadow-2xl hover:scale-105 transition-all duration-300 overflow-hidden" data-id="hero-cta-primary">
+                  <div class="absolute inset-0 bg-gradient-to-r from-secondary-500 to-accent-500 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                  <span class="relative flex items-center justify-center" data-id="hero-cta-content">
+                    Get Free Strategy Session
+                    <i data-lucide="arrow-right" class="ml-3 w-6 h-6 group-hover:translate-x-1 transition-transform" data-id="hero-cta-arrow"></i>
+                  </span>
+                </button>
+                <button class="group px-10 py-5 bg-white border-2 border-gray-200 text-gray-700 font-bold text-lg rounded-2xl hover:border-primary-500 hover:text-primary-500 hover:shadow-xl transition-all duration-300" data-id="hero-cta-secondary">
+                  <span class="flex items-center justify-center" data-id="hero-secondary-content">
+                    <i data-lucide="play" class="mr-3 w-6 h-6 group-hover:scale-110 transition-transform" data-id="hero-play-icon"></i>
+                    Watch Success Stories
+                  </span>
+                </button>
+              </div>
+
+              <!-- Enhanced Stats -->
+              <div class="grid grid-cols-3 gap-8 pt-8 border-t border-gray-200" data-id="hero-stats">
+                <div class="text-center group" data-id="hero-stat-1">
+                  <div class="text-3xl md:text-4xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-primary-500 to-secondary-500 mb-2 group-hover:scale-110 transition-transform" data-id="hero-stat-1-number">500+</div>
+                  <div class="text-sm text-gray-600 font-medium" data-id="hero-stat-1-label">Success Stories</div>
+                </div>
+                <div class="text-center group" data-id="hero-stat-2">
+                  <div class="text-3xl md:text-4xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-secondary-500 to-accent-500 mb-2 group-hover:scale-110 transition-transform" data-id="hero-stat-2-number">350%</div>
+                  <div class="text-sm text-gray-600 font-medium" data-id="hero-stat-2-label">Average ROI</div>
+                </div>
+                <div class="text-center group" data-id="hero-stat-3">
+                  <div class="text-3xl md:text-4xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-accent-500 to-primary-500 mb-2 group-hover:scale-110 transition-transform" data-id="hero-stat-3-number">24/7</div>
+                  <div class="text-sm text-gray-600 font-medium" data-id="hero-stat-3-label">Expert Support</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Right Content - Enhanced Dashboard -->
+            <div class="relative" data-id="hero-visual">
+              <div class="relative bg-white/80 backdrop-blur-sm rounded-3xl shadow-2xl p-8 border border-white/20 hover:shadow-3xl transition-all duration-500" data-id="hero-dashboard">
+                <!-- Dashboard Header -->
+                <div class="flex items-center justify-between mb-8" data-id="dashboard-header">
+                  <div data-id="dashboard-title-section">
+                    <h3 class="text-2xl font-bold text-gray-900 mb-1" data-id="dashboard-title">Live Analytics Dashboard</h3>
+                    <p class="text-sm text-gray-500" data-id="dashboard-subtitle">Real-time performance metrics</p>
+                  </div>
+                  <div class="flex space-x-2" data-id="dashboard-status">
+                    <div class="w-3 h-3 bg-green-400 rounded-full animate-pulse" data-id="status-live"></div>
+                    <span class="text-xs text-green-600 font-medium" data-id="status-text">Live</span>
+                  </div>
+                </div>
+
+                <!-- Key Metrics Grid -->
+                <div class="grid grid-cols-2 gap-6 mb-8" data-id="dashboard-metrics">
+                  <div class="bg-gradient-to-br from-primary-50 to-primary-100 p-6 rounded-2xl border border-primary-200" data-id="metric-1">
+                    <div class="flex items-center justify-between mb-3" data-id="metric-1-header">
+                      <i data-lucide="trending-up" class="w-8 h-8 text-primary-500" data-id="metric-1-icon"></i>
+                      <span class="text-xs text-green-600 bg-green-100 px-2 py-1 rounded-full font-medium" data-id="metric-1-trend">+18%</span>
+                    </div>
+                    <div class="text-3xl font-bold text-primary-600 mb-1" data-id="metric-1-value">245%</div>
+                    <div class="text-sm text-gray-600" data-id="metric-1-label">Traffic Growth</div>
+                  </div>
+                  <div class="bg-gradient-to-br from-secondary-50 to-secondary-100 p-6 rounded-2xl border border-secondary-200" data-id="metric-2">
+                    <div class="flex items-center justify-between mb-3" data-id="metric-2-header">
+                      <i data-lucide="dollar-sign" class="w-8 h-8 text-secondary-500" data-id="metric-2-icon"></i>
+                      <span class="text-xs text-green-600 bg-green-100 px-2 py-1 rounded-full font-medium" data-id="metric-2-trend">+25%</span>
+                    </div>
+                    <div class="text-3xl font-bold text-secondary-600 mb-1" data-id="metric-2-value">$2.4M</div>
+                    <div class="text-sm text-gray-600" data-id="metric-2-label">Revenue Generated</div>
+                  </div>
+                  <div class="bg-gradient-to-br from-accent-50 to-accent-100 p-6 rounded-2xl border border-accent-200" data-id="metric-3">
+                    <div class="flex items-center justify-between mb-3" data-id="metric-3-header">
+                      <i data-lucide="users" class="w-8 h-8 text-accent-500" data-id="metric-3-icon"></i>
+                      <span class="text-xs text-green-600 bg-green-100 px-2 py-1 rounded-full font-medium" data-id="metric-3-trend">+32%</span>
+                    </div>
+                    <div class="text-3xl font-bold text-accent-600 mb-1" data-id="metric-3-value">15K+</div>
+                    <div class="text-sm text-gray-600" data-id="metric-3-label">New Customers</div>
+                  </div>
+                  <div class="bg-gradient-to-br from-orange-50 to-orange-100 p-6 rounded-2xl border border-orange-200" data-id="metric-4">
+                    <div class="flex items-center justify-between mb-3" data-id="metric-4-header">
+                      <i data-lucide="target" class="w-8 h-8 text-orange-500" data-id="metric-4-icon"></i>
+                      <span class="text-xs text-green-600 bg-green-100 px-2 py-1 rounded-full font-medium" data-id="metric-4-trend">+12%</span>
+                    </div>
+                    <div class="text-3xl font-bold text-orange-600 mb-1" data-id="metric-4-value">4.2%</div>
+                    <div class="text-sm text-gray-600" data-id="metric-4-label">Conversion Rate</div>
+                  </div>
+                </div>
+
+                <!-- Interactive Chart -->
+                <div class="h-40 bg-gradient-to-r from-gray-50 to-gray-100 rounded-2xl relative overflow-hidden border border-gray-200" data-id="chart-container">
+                  <div class="absolute inset-0 flex items-end justify-around p-6" data-id="chart-bars">
+                    <div class="flex flex-col items-center" data-id="chart-item-1">
+                      <div class="w-10 bg-gradient-to-t from-primary-500 to-primary-400 rounded-t-lg animate-pulse" style="height: 60%" data-id="bar-1"></div>
+                      <span class="text-xs text-gray-500 mt-2" data-id="bar-1-label">Jan</span>
+                    </div>
+                    <div class="flex flex-col items-center" data-id="chart-item-2">
+                      <div class="w-10 bg-gradient-to-t from-secondary-500 to-secondary-400 rounded-t-lg animate-pulse" style="height: 85%" data-id="bar-2"></div>
+                      <span class="text-xs text-gray-500 mt-2" data-id="bar-2-label">Feb</span>
+                    </div>
+                    <div class="flex flex-col items-center" data-id="chart-item-3">
+                      <div class="w-10 bg-gradient-to-t from-accent-500 to-accent-400 rounded-t-lg animate-pulse" style="height: 45%" data-id="bar-3"></div>
+                      <span class="text-xs text-gray-500 mt-2" data-id="bar-3-label">Mar</span>
+                    </div>
+                    <div class="flex flex-col items-center" data-id="chart-item-4">
+                      <div class="w-10 bg-gradient-to-t from-primary-500 to-secondary-400 rounded-t-lg animate-pulse" style="height: 95%" data-id="bar-4"></div>
+                      <span class="text-xs text-gray-500 mt-2" data-id="bar-4-label">Apr</span>
+                    </div>
+                    <div class="flex flex-col items-center" data-id="chart-item-5">
+                      <div class="w-10 bg-gradient-to-t from-secondary-500 to-accent-400 rounded-t-lg animate-pulse" style="height: 75%" data-id="bar-5"></div>
+                      <span class="text-xs text-gray-500 mt-2" data-id="bar-5-label">May</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Floating Success Indicators -->
+              <div class="absolute -top-6 -right-6 bg-white rounded-2xl shadow-xl p-4 border border-green-100 animate-float" data-id="floating-indicator-1">
+                <div class="flex items-center" data-id="indicator-1-content">
+                  <div class="w-3 h-3 bg-green-400 rounded-full mr-2 animate-pulse" data-id="indicator-1-dot"></div>
+                  <span class="text-sm font-semibold text-green-600" data-id="indicator-1-text">+127 Leads Today</span>
+                </div>
+              </div>
+              
+              <div class="absolute -bottom-4 -left-6 bg-white rounded-2xl shadow-xl p-4 border border-blue-100 animate-float" style="animation-delay: 1s" data-id="floating-indicator-2">
+                <div class="flex items-center" data-id="indicator-2-content">
+                  <div class="w-3 h-3 bg-blue-400 rounded-full mr-2 animate-pulse" data-id="indicator-2-dot"></div>
+                  <span class="text-sm font-semibold text-blue-600" data-id="indicator-2-text">98% Client Satisfaction</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Enhanced Trusted By Section -->
+    <section class="py-20 bg-gradient-to-r from-gray-50 to-white" data-id="trusted-section">
+      <div class="container mx-auto px-6 lg:px-8">
+        <div class="text-center mb-12" data-id="trusted-header">
+          <p class="text-lg text-gray-600 font-semibold mb-8" data-id="trusted-label">Trusted by 500+ industry leaders worldwide</p>
+          <div class="grid grid-cols-2 md:grid-cols-5 gap-8 items-center opacity-70" data-id="trusted-logos">
+            <div class="text-center group" data-id="logo-1">
+              <div class="text-3xl font-bold text-gray-400 group-hover:text-primary-500 transition-colors" data-id="logo-1-text">TechCorp</div>
+              <div class="text-xs text-gray-300 mt-1" data-id="logo-1-desc">Fortune 500</div>
+            </div>
+            <div class="text-center group" data-id="logo-2">
+              <div class="text-3xl font-bold text-gray-400 group-hover:text-secondary-500 transition-colors" data-id="logo-2-text">InnovateCo</div>
+              <div class="text-xs text-gray-300 mt-1" data-id="logo-2-desc">StartUp Leader</div>
+            </div>
+            <div class="text-center group" data-id="logo-3">
+              <div class="text-3xl font-bold text-gray-400 group-hover:text-accent-500 transition-colors" data-id="logo-3-text">FutureSync</div>
+              <div class="text-xs text-gray-300 mt-1" data-id="logo-3-desc">Tech Innovation</div>
+            </div>
+            <div class="text-center group" data-id="logo-4">
+              <div class="text-3xl font-bold text-gray-400 group-hover:text-primary-500 transition-colors" data-id="logo-4-text">DataFlow</div>
+              <div class="text-xs text-gray-300 mt-1" data-id="logo-4-desc">AI Solutions</div>
+            </div>
+            <div class="text-center group" data-id="logo-5">
+              <div class="text-3xl font-bold text-gray-400 group-hover:text-secondary-500 transition-colors" data-id="logo-5-text">CloudVision</div>
+              <div class="text-xs text-gray-300 mt-1" data-id="logo-5-desc">Cloud Services</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Enhanced Services Section -->
+    <section class="py-24 bg-white" data-id="services-section">
+      <div class="container mx-auto px-6 lg:px-8">
+        <div class="text-center mb-20" data-id="services-header">
+          <div class="inline-flex items-center px-4 py-2 bg-primary-100 text-primary-700 rounded-full text-sm font-semibold mb-6" data-id="services-badge">
+            <i data-lucide="zap" class="w-4 h-4 mr-2" data-id="services-badge-icon"></i>
+            Our Services
+          </div>
+          <h2 class="text-4xl lg:text-6xl font-bold text-gray-900 mb-8" data-id="services-title">
+            <span class="text-primary-500">Expert</span> Digital Solutions
+          </h2>
+          <p class="text-xl text-gray-600 max-w-4xl mx-auto leading-relaxed" data-id="services-subtitle">
+            We offer comprehensive digital marketing solutions designed to accelerate your business growth 
+            and establish your brand as an industry leader.
+          </p>
+        </div>
+
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-10" data-id="services-grid">
+          <!-- SEO Service Enhanced -->
+          <div class="group relative bg-white rounded-3xl p-10 shadow-lg hover:shadow-2xl transition-all duration-500 hover:-translate-y-4 border border-gray-100 hover:border-primary-200" data-id="service-seo">
+            <div class="absolute inset-0 bg-gradient-to-br from-primary-500/5 to-secondary-500/5 rounded-3xl opacity-0 group-hover:opacity-100 transition-opacity duration-500" data-id="service-seo-bg"></div>
+            <div class="relative z-10" data-id="service-seo-content">
+              <div class="w-20 h-20 bg-gradient-to-br from-primary-500 to-primary-600 rounded-3xl flex items-center justify-center mb-8 group-hover:scale-110 transition-transform duration-300" data-id="service-seo-icon-bg">
+                <i data-lucide="search" class="w-10 h-10 text-white" data-id="service-seo-icon"></i>
+              </div>
+              <h3 class="text-2xl font-bold text-gray-900 mb-4 group-hover:text-primary-600 transition-colors" data-id="service-seo-title">SEO Optimization</h3>
+              <p class="text-gray-600 mb-8 leading-relaxed text-lg" data-id="service-seo-description">
+                Dominate search results with our proven SEO strategies. Increase organic traffic, improve rankings, and boost your online visibility.
+              </p>
+              <div class="space-y-3 mb-8" data-id="service-seo-features">
+                <div class="flex items-center text-sm text-gray-600" data-id="seo-feature-1">
+                  <i data-lucide="check" class="w-4 h-4 text-green-500 mr-2" data-id="seo-check-1"></i>
+                  Keyword Research & Strategy
+                </div>
+                <div class="flex items-center text-sm text-gray-600" data-id="seo-feature-2">
+                  <i data-lucide="check" class="w-4 h-4 text-green-500 mr-2" data-id="seo-check-2"></i>
+                  Technical SEO Optimization
+                </div>
+                <div class="flex items-center text-sm text-gray-600" data-id="seo-feature-3">
+                  <i data-lucide="check" class="w-4 h-4 text-green-500 mr-2" data-id="seo-check-3"></i>
+                  Content & Link Building
+                </div>
+              </div>
+              <div class="flex items-center text-primary-500 font-semibold group-hover:text-primary-600 transition-colors cursor-pointer" data-id="service-seo-cta">
+                <span data-id="service-seo-cta-text">Learn More</span>
+                <i data-lucide="arrow-right" class="ml-2 w-5 h-5 group-hover:translate-x-1 transition-transform" data-id="service-seo-cta-arrow"></i>
+              </div>
+            </div>
+          </div>
+
+          <!-- PPC Service Enhanced -->
+          <div class="group relative bg-white rounded-3xl p-10 shadow-lg hover:shadow-2xl transition-all duration-500 hover:-translate-y-4 border border-gray-100 hover:border-secondary-200" data-id="service-ppc">
+            <div class="absolute inset-0 bg-gradient-to-br from-secondary-500/5 to-accent-500/5 rounded-3xl opacity-0 group-hover:opacity-100 transition-opacity duration-500" data-id="service-ppc-bg"></div>
+            <div class="relative z-10" data-id="service-ppc-content">
+              <div class="w-20 h-20 bg-gradient-to-br from-secondary-500 to-secondary-600 rounded-3xl flex items-center justify-center mb-8 group-hover:scale-110 transition-transform duration-300" data-id="service-ppc-icon-bg">
+                <i data-lucide="target" class="w-10 h-10 text-white" data-id="service-ppc-icon"></i>
+              </div>
+              <h3 class="text-2xl font-bold text-gray-900 mb-4 group-hover:text-secondary-600 transition-colors" data-id="service-ppc-title">PPC Advertising</h3>
+              <p class="text-gray-600 mb-8 leading-relaxed text-lg" data-id="service-ppc-description">
+                Maximize ROI with targeted pay-per-click campaigns. Drive qualified traffic and convert visitors into loyal customers.
+              </p>
+              <div class="space-y-3 mb-8" data-id="service-ppc-features">
+                <div class="flex items-center text-sm text-gray-600" data-id="ppc-feature-1">
+                  <i data-lucide="check" class="w-4 h-4 text-green-500 mr-2" data-id="ppc-check-1"></i>
+                  Google Ads Management
+                </div>
+                <div class="flex items-center text-sm text-gray-600" data-id="ppc-feature-2">
+                  <i data-lucide="check" class="w-4 h-4 text-green-500 mr-2" data-id="ppc-check-2"></i>
+                  Social Media Advertising
+                </div>
+                <div class="flex items-center text-sm text-gray-600" data-id="ppc-feature-3">
+                  <i data-lucide="check" class="w-4 h-4 text-green-500 mr-2" data-id="ppc-check-3"></i>
+                  Conversion Optimization
+                </div>
+              </div>
+              <div class="flex items-center text-secondary-500 font-semibold group-hover:text-secondary-600 transition-colors cursor-pointer" data-id="service-ppc-cta">
+                <span data-id="service-ppc-cta-text">Learn More</span>
+                <i data-lucide="arrow-right" class="ml-2 w-5 h-5 group-hover:translate-x-1 transition-transform" data-id="service-ppc-cta-arrow"></i>
+              </div>
+            </div>
+          </div>
+
+          <!-- Social Media Service Enhanced -->
+          <div class="group relative bg-white rounded-3xl p-10 shadow-lg hover:shadow-2xl transition-all duration-500 hover:-translate-y-4 border border-gray-100 hover:border-accent-200" data-id="service-social">
+            <div class="absolute inset-0 bg-gradient-to-br from-accent-500/5 to-primary-500/5 rounded-3xl opacity-0 group-hover:opacity-100 transition-opacity duration-500" data-id="service-social-bg"></div>
+            <div class="relative z-10" data-id="service-social-content">
+              <div class="w-20 h-20 bg-gradient-to-br from-accent-500 to-accent-600 rounded-3xl flex items-center justify-center mb-8 group-hover:scale-110 transition-transform duration-300" data-id="service-social-icon-bg">
+                <i data-lucide="share-2" class="w-10 h-10 text-white" data-id="service-social-icon"></i>
+              </div>
+              <h3 class="text-2xl font-bold text-gray-900 mb-4 group-hover:text-accent-600 transition-colors" data-id="service-social-title">Social Media Marketing</h3>
+              <p class="text-gray-600 mb-8 leading-relaxed text-lg" data-id="service-social-description">
+                Build brand awareness and engage your audience across all social platforms with compelling content strategies.
+              </p>
+              <div class="space-y-3 mb-8" data-id="service-social-features">
+                <div class="flex items-center text-sm text-gray-600" data-id="social-feature-1">
+                  <i data-lucide="check" class="w-4 h-4 text-green-500 mr-2" data-id="social-check-1"></i>
+                  Content Creation & Strategy
+                </div>
+                <div class="flex items-center text-sm text-gray-600" data-id="social-feature-2">
+                  <i data-lucide="check" class="w-4 h-4 text-green-500 mr-2" data-id="social-check-2"></i>
+                  Community Management
+                </div>
+                <div class="flex items-center text-sm text-gray-600" data-id="social-feature-3">
+                  <i data-lucide="check" class="w-4 h-4 text-green-500 mr-2" data-id="social-check-3"></i>
+                  Influencer Partnerships
+                </div>
+              </div>
+              <div class="flex items-center text-accent-500 font-semibold group-hover:text-accent-600 transition-colors cursor-pointer" data-id="service-social-cta">
+                <span data-id="service-social-cta-text">Learn More</span>
+                <i data-lucide="arrow-right" class="ml-2 w-5 h-5 group-hover:translate-x-1 transition-transform" data-id="service-social-cta-arrow"></i>
+              </div>
+            </div>
+          </div>
+
+          <!-- Web Design Service Enhanced -->
+          <div class="group relative bg-white rounded-3xl p-10 shadow-lg hover:shadow-2xl transition-all duration-500 hover:-translate-y-4 border border-gray-100 hover:border-primary-200" data-id="service-web">
+            <div class="absolute inset-0 bg-gradient-to-br from-primary-500/5 to-secondary-500/5 rounded-3xl opacity-0 group-hover:opacity-100 transition-opacity duration-500" data-id="service-web-bg"></div>
+            <div class="relative z-10" data-id="service-web-content">
+              <div class="w-20 h-20 bg-gradient-to-br from-primary-500 to-secondary-500 rounded-3xl flex items-center justify-center mb-8 group-hover:scale-110 transition-transform duration-300" data-id="service-web-icon-bg">
+                <i data-lucide="monitor" class="w-10 h-10 text-white" data-id="service-web-icon"></i>
+              </div>
+              <h3 class="text-2xl font-bold text-gray-900 mb-4 group-hover:text-primary-600 transition-colors" data-id="service-web-title">Web Design & Development</h3>
+              <p class="text-gray-600 mb-8 leading-relaxed text-lg" data-id="service-web-description">
+                Create stunning, responsive websites that convert. From design to development, we build digital experiences that work.
+              </p>
+              <div class="space-y-3 mb-8" data-id="service-web-features">
+                <div class="flex items-center text-sm text-gray-600" data-id="web-feature-1">
+                  <i data-lucide="check" class="w-4 h-4 text-green-500 mr-2" data-id="web-check-1"></i>
+                  Custom Web Design
+                </div>
+                <div class="flex items-center text-sm text-gray-600" data-id="web-feature-2">
+                  <i data-lucide="check" class="w-4 h-4 text-green-500 mr-2" data-id="web-check-2"></i>
+                  E-commerce Development
+                </div>
+                <div class="flex items-center text-sm text-gray-600" data-id="web-feature-3">
+                  <i data-lucide="check" class="w-4 h-4 text-green-500 mr-2" data-id="web-check-3"></i>
+                  Mobile Optimization
+                </div>
+              </div>
+              <div class="flex items-center text-primary-500 font-semibold group-hover:text-primary-600 transition-colors cursor-pointer" data-id="service-web-cta">
+                <span data-id="service-web-cta-text">Learn More</span>
+                <i data-lucide="arrow-right" class="ml-2 w-5 h-5 group-hover:translate-x-1 transition-transform" data-id="service-web-cta-arrow"></i>
+              </div>
+            </div>
+          </div>
+
+          <!-- Content Marketing Service Enhanced -->
+          <div class="group relative bg-white rounded-3xl p-10 shadow-lg hover:shadow-2xl transition-all duration-500 hover:-translate-y-4 border border-gray-100 hover:border-secondary-200" data-id="service-content">
+            <div class="absolute inset-0 bg-gradient-to-br from-secondary-500/5 to-accent-500/5 rounded-3xl opacity-0 group-hover:opacity-100 transition-opacity duration-500" data-id="service-content-bg"></div>
+            <div class="relative z-10" data-id="service-content-content">
+              <div class="w-20 h-20 bg-gradient-to-br from-secondary-500 to-accent-500 rounded-3xl flex items-center justify-center mb-8 group-hover:scale-110 transition-transform duration-300" data-id="service-content-icon-bg">
+                <i data-lucide="pen-tool" class="w-10 h-10 text-white" data-id="service-content-icon"></i>
+              </div>
+              <h3 class="text-2xl font-bold text-gray-900 mb-4 group-hover:text-secondary-600 transition-colors" data-id="service-content-title">Content Marketing</h3>
+              <p class="text-gray-600 mb-8 leading-relaxed text-lg" data-id="service-content-description">
+                Engage and educate your audience with compelling content that drives action and builds lasting relationships.
+              </p>
+              <div class="space-y-3 mb-8" data-id="service-content-features">
+                <div class="flex items-center text-sm text-gray-600" data-id="content-feature-1">
+                  <i data-lucide="check" class="w-4 h-4 text-green-500 mr-2" data-id="content-check-1"></i>
+                  Blog & Article Writing
+                </div>
+                <div class="flex items-center text-sm text-gray-600" data-id="content-feature-2">
+                  <i data-lucide="check" class="w-4 h-4 text-green-500 mr-2" data-id="content-check-2"></i>
+                  Video Content Production
+                </div>
+                <div class="flex items-center text-sm text-gray-600" data-id="content-feature-3">
+                  <i data-lucide="check" class="w-4 h-4 text-green-500 mr-2" data-id="content-check-3"></i>
+                  Email Marketing Campaigns
+                </div>
+              </div>
+              <div class="flex items-center text-secondary-500 font-semibold group-hover:text-secondary-600 transition-colors cursor-pointer" data-id="service-content-cta">
+                <span data-id="service-content-cta-text">Learn More</span>
+                <i data-lucide="arrow-right" class="ml-2 w-5 h-5 group-hover:translate-x-1 transition-transform" data-id="service-content-cta-arrow"></i>
+              </div>
+            </div>
+          </div>
+
+          <!-- Analytics Service Enhanced -->
+          <div class="group relative bg-white rounded-3xl p-10 shadow-lg hover:shadow-2xl transition-all duration-500 hover:-translate-y-4 border border-gray-100 hover:border-accent-200" data-id="service-analytics">
+            <div class="absolute inset-0 bg-gradient-to-br from-accent-500/5 to-primary-500/5 rounded-3xl opacity-0 group-hover:opacity-100 transition-opacity duration-500" data-id="service-analytics-bg"></div>
+            <div class="relative z-10" data-id="service-analytics-content">
+              <div class="w-20 h-20 bg-gradient-to-br from-accent-500 to-primary-500 rounded-3xl flex items-center justify-center mb-8 group-hover:scale-110 transition-transform duration-300" data-id="service-analytics-icon-bg">
+                <i data-lucide="bar-chart-3" class="w-10 h-10 text-white" data-id="service-analytics-icon"></i>
+              </div>
+              <h3 class="text-2xl font-bold text-gray-900 mb-4 group-hover:text-accent-600 transition-colors" data-id="service-analytics-title">Analytics & Reporting</h3>
+              <p class="text-gray-600 mb-8 leading-relaxed text-lg" data-id="service-analytics-description">
+                Make data-driven decisions with comprehensive analytics and detailed reporting on all your marketing efforts.
+              </p>
+              <div class="space-y-3 mb-8" data-id="service-analytics-features">
+                <div class="flex items-center text-sm text-gray-600" data-id="analytics-feature-1">
+                  <i data-lucide="check" class="w-4 h-4 text-green-500 mr-2" data-id="analytics-check-1"></i>
+                  Custom Dashboards
+                </div>
+                <div class="flex items-center text-sm text-gray-600" data-id="analytics-feature-2">
+                  <i data-lucide="check" class="w-4 h-4 text-green-500 mr-2" data-id="analytics-check-2"></i>
+                  Performance Tracking
+                </div>
+                <div class="flex items-center text-sm text-gray-600" data-id="analytics-feature-3">
+                  <i data-lucide="check" class="w-4 h-4 text-green-500 mr-2" data-id="analytics-check-3"></i>
+                  ROI Analysis & Insights
+                </div>
+              </div>
+              <div class="flex items-center text-accent-500 font-semibold group-hover:text-accent-600 transition-colors cursor-pointer" data-id="service-analytics-cta">
+                <span data-id="service-analytics-cta-text">Learn More</span>
+                <i data-lucide="arrow-right" class="ml-2 w-5 h-5 group-hover:translate-x-1 transition-transform" data-id="service-analytics-cta-arrow"></i>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="text-center mt-16" data-id="services-bottom-cta">
+          <a 
+            href="services.html" 
+            class="group inline-flex items-center px-10 py-5 bg-gradient-to-r from-primary-500 to-secondary-500 text-white font-bold text-lg rounded-2xl hover:shadow-2xl hover:scale-105 transition-all duration-300"
+            data-id="services-view-all-btn"
+          >
+            <span data-id="services-view-all-text">Explore All Services</span>
+            <i data-lucide="arrow-right" class="ml-3 w-6 h-6 group-hover:translate-x-1 transition-transform" data-id="services-view-all-arrow"></i>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Enhanced Why Choose Us Section -->
+    <section class="py-24 bg-gradient-to-br from-gray-50 to-white" data-id="why-choose-section">
+      <div class="container mx-auto px-6 lg:px-8">
+        <div class="grid lg:grid-cols-2 gap-20 items-center">
+          <!-- Left Content Enhanced -->
+          <div data-id="why-choose-content">
+            <div class="inline-flex items-center px-4 py-2 bg-primary-100 text-primary-700 rounded-full text-sm font-semibold mb-6" data-id="why-choose-badge">
+              <i data-lucide="award" class="w-4 h-4 mr-2" data-id="why-choose-badge-icon"></i>
+              Why Choose Us
+            </div>
+            <h2 class="text-4xl lg:text-6xl font-bold text-gray-900 mb-8" data-id="why-choose-title">
+              Why Choose 
+              <span class="text-transparent bg-clip-text bg-gradient-to-r from-primary-500 to-secondary-500">DigitalPro</span>?
+            </h2>
+            <p class="text-xl text-gray-600 mb-12 leading-relaxed" data-id="why-choose-subtitle">
+              We combine creativity with data-driven strategies to deliver exceptional results that transform your business into an industry leader.
+            </p>
+
+            <div class="space-y-8" data-id="why-choose-features">
+              <!-- Enhanced Feature 1 -->
+              <div class="flex items-start group" data-id="feature-1">
+                <div class="flex-shrink-0 w-16 h-16 bg-gradient-to-br from-primary-500 to-primary-600 rounded-2xl flex items-center justify-center group-hover:scale-110 transition-transform duration-300" data-id="feature-1-icon-bg">
+                  <i data-lucide="trophy" class="w-8 h-8 text-white" data-id="feature-1-icon"></i>
+                </div>
+                <div class="ml-6" data-id="feature-1-content">
+                  <h3 class="text-2xl font-bold text-gray-900 mb-3 group-hover:text-primary-600 transition-colors" data-id="feature-1-title">Proven Track Record</h3>
+                  <p class="text-gray-600 text-lg leading-relaxed" data-id="feature-1-description">5+ years of excellence with 500+ successful campaigns across diverse industries. Our results speak for themselves.</p>
+                  <div class="mt-3 text-sm text-primary-600 font-semibold" data-id="feature-1-stat">98% Client Retention Rate</div>
+                </div>
+              </div>
+
+              <!-- Enhanced Feature 2 -->
+              <div class="flex items-start group" data-id="feature-2">
+                <div class="flex-shrink-0 w-16 h-16 bg-gradient-to-br from-secondary-500 to-secondary-600 rounded-2xl flex items-center justify-center group-hover:scale-110 transition-transform duration-300" data-id="feature-2-icon-bg">
+                  <i data-lucide="users" class="w-8 h-8 text-white" data-id="feature-2-icon"></i>
+                </div>
+                <div class="ml-6" data-id="feature-2-content">
+                  <h3 class="text-2xl font-bold text-gray-900 mb-3 group-hover:text-secondary-600 transition-colors" data-id="feature-2-title">Expert Team</h3>
+                  <p class="text-gray-600 text-lg leading-relaxed" data-id="feature-2-description">Certified professionals with specialized expertise in every aspect of digital marketing and cutting-edge strategies.</p>
+                  <div class="mt-3 text-sm text-secondary-600 font-semibold" data-id="feature-2-stat">50+ Certified Specialists</div>
+                </div>
+              </div>
+
+              <!-- Enhanced Feature 3 -->
+              <div class="flex items-start group" data-id="feature-3">
+                <div class="flex-shrink-0 w-16 h-16 bg-gradient-to-br from-accent-500 to-accent-600 rounded-2xl flex items-center justify-center group-hover:scale-110 transition-transform duration-300" data-id="feature-3-icon-bg">
+                  <i data-lucide="zap" class="w-8 h-8 text-white" data-id="feature-3-icon"></i>
+                </div>
+                <div class="ml-6" data-id="feature-3-content">
+                  <h3 class="text-2xl font-bold text-gray-900 mb-3 group-hover:text-accent-600 transition-colors" data-id="feature-3-title">Lightning Fast Results</h3>
+                  <p class="text-gray-600 text-lg leading-relaxed" data-id="feature-3-description">Rapid turnaround times without compromising quality. See measurable improvements in your first month.</p>
+                  <div class="mt-3 text-sm text-accent-600 font-semibold" data-id="feature-3-stat">Results in 30 Days or Less</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Visual Enhanced -->
+          <div class="relative" data-id="why-choose-visual">
+            <div class="relative z-10" data-id="why-choose-image-container">
+              <img 
+                src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=800&h=600" 
+                alt="Expert team collaboration" 
+                class="rounded-3xl shadow-2xl group-hover:shadow-3xl transition-shadow duration-300"
+                data-id="why-choose-image"
+              >
+              
+              <!-- Enhanced Floating Stats -->
+              <div class="absolute -top-8 -right-8 bg-white/90 backdrop-blur-sm rounded-3xl shadow-xl p-8 border border-white/20 animate-float" data-id="floating-stat-1">
+                <div class="text-center" data-id="floating-stat-1-content">
+                  <div class="text-4xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-primary-500 to-secondary-500 mb-2" data-id="floating-stat-1-number">98%</div>
+                  <div class="text-sm text-gray-600 font-semibold" data-id="floating-stat-1-label">Client Satisfaction</div>
+                </div>
+              </div>
+              
+              <div class="absolute -bottom-8 -left-8 bg-white/90 backdrop-blur-sm rounded-3xl shadow-xl p-8 border border-white/20 animate-float" style="animation-delay: 1s" data-id="floating-stat-2">
+                <div class="text-center" data-id="floating-stat-2-content">
+                  <div class="text-4xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-secondary-500 to-accent-500 mb-2" data-id="floating-stat-2-number">24/7</div>
+                  <div class="text-sm text-gray-600 font-semibold" data-id="floating-stat-2-label">Support Available</div>
+                </div>
+              </div>
+              
+              <div class="absolute top-1/2 -right-6 bg-white/90 backdrop-blur-sm rounded-2xl shadow-xl p-4 border border-white/20 animate-float" style="animation-delay: 2s" data-id="floating-stat-3">
+                <div class="flex items-center" data-id="floating-stat-3-content">
+                  <div class="w-3 h-3 bg-green-400 rounded-full mr-3 animate-pulse" data-id="floating-stat-3-dot"></div>
+                  <div data-id="floating-stat-3-text">
+                    <div class="text-sm font-bold text-gray-900" data-id="floating-stat-3-title">Live Support</div>
+                    <div class="text-xs text-gray-500" data-id="floating-stat-3-subtitle">Always Online</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Enhanced Testimonials Section -->
+    <section class="py-24 bg-white" data-id="testimonials-section">
+      <div class="container mx-auto px-6 lg:px-8">
+        <div class="text-center mb-20" data-id="testimonials-header">
+          <div class="inline-flex items-center px-4 py-2 bg-secondary-100 text-secondary-700 rounded-full text-sm font-semibold mb-6" data-id="testimonials-badge">
+            <i data-lucide="heart" class="w-4 h-4 mr-2" data-id="testimonials-badge-icon"></i>
+            Client Success Stories
+          </div>
+          <h2 class="text-4xl lg:text-6xl font-bold text-gray-900 mb-8" data-id="testimonials-title">
+            What Our <span class="text-transparent bg-clip-text bg-gradient-to-r from-primary-500 to-secondary-500">Clients</span> Say
+          </h2>
+          <p class="text-xl text-gray-600 max-w-4xl mx-auto leading-relaxed" data-id="testimonials-subtitle">
+            Don't just take our word for it - hear from the businesses we've helped transform into industry leaders
+          </p>
+        </div>
+
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-10" data-id="testimonials-grid">
+          <!-- Enhanced Testimonial 1 -->
+          <div class="group relative bg-white rounded-3xl p-10 shadow-lg hover:shadow-2xl transition-all duration-300 border border-gray-100 hover:border-primary-200" data-id="testimonial-1">
+            <div class="absolute inset-0 bg-gradient-to-br from-primary-500/5 to-secondary-500/5 rounded-3xl opacity-0 group-hover:opacity-100 transition-opacity duration-300" data-id="testimonial-1-bg"></div>
+            <div class="relative z-10" data-id="testimonial-1-content">
+              <div class="flex items-center mb-8" data-id="testimonial-1-header">
+                <img 
+                  src="https://images.unsplash.com/photo-1494790108755-2616b332c3b8?auto=format&fit=crop&w=150&h=150" 
+                  alt="Sarah Johnson CEO" 
+                  class="w-16 h-16 rounded-full mr-4 border-4 border-primary-100"
+                  data-id="testimonial-1-avatar"
+                >
+                <div data-id="testimonial-1-info">
+                  <h4 class="text-xl font-bold text-gray-900" data-id="testimonial-1-name">Sarah Johnson</h4>
+                  <p class="text-sm text-gray-500" data-id="testimonial-1-title">CEO, TechStart Inc</p>
+                  <div class="flex text-yellow-400 mt-2" data-id="testimonial-1-rating">
+                    <i data-lucide="star" class="w-4 h-4 fill-current" data-id="star-1-1"></i>
+                    <i data-lucide="star" class="w-4 h-4 fill-current" data-id="star-1-2"></i>
+                    <i data-lucide="star" class="w-4 h-4 fill-current" data-id="star-1-3"></i>
+                    <i data-lucide="star" class="w-4 h-4 fill-current" data-id="star-1-4"></i>
+                    <i data-lucide="star" class="w-4 h-4 fill-current" data-id="star-1-5"></i>
+                  </div>
+                </div>
+              </div>
+              <p class="text-gray-600 leading-relaxed text-lg mb-6" data-id="testimonial-1-text">
+                "DigitalPro completely transformed our online presence. Our website traffic increased by 300% and lead generation improved dramatically. Their expertise is unmatched!"
+              </p>
+              <div class="flex items-center justify-between pt-6 border-t border-gray-100" data-id="testimonial-1-footer">
+                <div class="text-sm text-gray-500" data-id="testimonial-1-result">300% Traffic Increase</div>
+                <div class="text-sm font-semibold text-primary-500" data-id="testimonial-1-industry">Tech Startup</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Enhanced Testimonial 2 -->
+          <div class="group relative bg-white rounded-3xl p-10 shadow-lg hover:shadow-2xl transition-all duration-300 border border-gray-100 hover:border-secondary-200" data-id="testimonial-2">
+            <div class="absolute inset-0 bg-gradient-to-br from-secondary-500/5 to-accent-500/5 rounded-3xl opacity-0 group-hover:opacity-100 transition-opacity duration-300" data-id="testimonial-2-bg"></div>
+            <div class="relative z-10" data-id="testimonial-2-content">
+              <div class="flex items-center mb-8" data-id="testimonial-2-header">
+                <img 
+                  src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=150&h=150" 
+                  alt="Mike Chen Founder" 
+                  class="w-16 h-16 rounded-full mr-4 border-4 border-secondary-100"
+                  data-id="testimonial-2-avatar"
+                >
+                <div data-id="testimonial-2-info">
+                  <h4 class="text-xl font-bold text-gray-900" data-id="testimonial-2-name">Mike Chen</h4>
+                  <p class="text-sm text-gray-500" data-id="testimonial-2-title">Founder, E-Shop Pro</p>
+                  <div class="flex text-yellow-400 mt-2" data-id="testimonial-2-rating">
+                    <i data-lucide="star" class="w-4 h-4 fill-current" data-id="star-2-1"></i>
+                    <i data-lucide="star" class="w-4 h-4 fill-current" data-id="star-2-2"></i>
+                    <i data-lucide="star" class="w-4 h-4 fill-current" data-id="star-2-3"></i>
+                    <i data-lucide="star" class="w-4 h-4 fill-current" data-id="star-2-4"></i>
+                    <i data-lucide="star" class="w-4 h-4 fill-current" data-id="star-2-5"></i>
+                  </div>
+                </div>
+              </div>
+              <p class="text-gray-600 leading-relaxed text-lg mb-6" data-id="testimonial-2-text">
+                "The ROI from their PPC campaigns exceeded our expectations by 200%. Professional team with excellent communication throughout the entire process."
+              </p>
+              <div class="flex items-center justify-between pt-6 border-t border-gray-100" data-id="testimonial-2-footer">
+                <div class="text-sm text-gray-500" data-id="testimonial-2-result">400% ROI Increase</div>
+                <div class="text-sm font-semibold text-secondary-500" data-id="testimonial-2-industry">E-commerce</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Enhanced Testimonial 3 -->
+          <div class="group relative bg-white rounded-3xl p-10 shadow-lg hover:shadow-2xl transition-all duration-300 border border-gray-100 hover:border-accent-200" data-id="testimonial-3">
+            <div class="absolute inset-0 bg-gradient-to-br from-accent-500/5 to-primary-500/5 rounded-3xl opacity-0 group-hover:opacity-100 transition-opacity duration-300" data-id="testimonial-3-bg"></div>
+            <div class="relative z-10" data-id="testimonial-3-content">
+              <div class="flex items-center mb-8" data-id="testimonial-3-header">
+                <img 
+                  src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&w=150&h=150" 
+                  alt="Emma Davis Marketing Director" 
+                  class="w-16 h-16 rounded-full mr-4 border-4 border-accent-100"
+                  data-id="testimonial-3-avatar"
+                >
+                <div data-id="testimonial-3-info">
+                  <h4 class="text-xl font-bold text-gray-900" data-id="testimonial-3-name">Emma Davis</h4>
+                  <p class="text-sm text-gray-500" data-id="testimonial-3-title">Marketing Director, GrowFast</p>
+                  <div class="flex text-yellow-400 mt-2" data-id="testimonial-3-rating">
+                    <i data-lucide="star" class="w-4 h-4 fill-current" data-id="star-3-1"></i>
+                    <i data-lucide="star" class="w-4 h-4 fill-current" data-id="star-3-2"></i>
+                    <i data-lucide="star" class="w-4 h-4 fill-current" data-id="star-3-3"></i>
+                    <i data-lucide="star" class="w-4 h-4 fill-current" data-id="star-3-4"></i>
+                    <i data-lucide="star" class="w-4 h-4 fill-current" data-id="star-3-5"></i>
+                  </div>
+                </div>
+              </div>
+              <p class="text-gray-600 leading-relaxed text-lg mb-6" data-id="testimonial-3-text">
+                "Their social media strategies helped us build an incredible brand presence. Engagement rates increased by 400% in just 6 months. Outstanding results!"
+              </p>
+              <div class="flex items-center justify-between pt-6 border-t border-gray-100" data-id="testimonial-3-footer">
+                <div class="text-sm text-gray-500" data-id="testimonial-3-result">400% Engagement Boost</div>
+                <div class="text-sm font-semibold text-accent-500" data-id="testimonial-3-industry">SaaS Company</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Enhanced CTA Section -->
+    <section class="py-24 bg-gradient-to-r from-primary-500 via-secondary-500 to-accent-500 relative overflow-hidden" data-id="final-cta-section">
+      <!-- Dynamic Background Elements -->
+      <div class="absolute inset-0 opacity-10" data-id="cta-bg-pattern">
+        <div class="absolute top-10 left-10 w-40 h-40 bg-white rounded-full animate-pulse-slow blur-sm" data-id="cta-bg-1"></div>
+        <div class="absolute top-40 right-20 w-32 h-32 bg-white rounded-full animate-bounce-slow blur-sm" data-id="cta-bg-2"></div>
+        <div class="absolute bottom-20 left-1/3 w-24 h-24 bg-white rounded-full animate-pulse-slow blur-sm" data-id="cta-bg-3"></div>
+        <div class="absolute bottom-40 right-1/4 w-28 h-28 bg-white rounded-full animate-float blur-sm" data-id="cta-bg-4"></div>
+      </div>
+
+      <div class="container mx-auto px-6 lg:px-8 relative z-10">
+        <div class="text-center max-w-5xl mx-auto" data-id="final-cta-content">
+          <div class="inline-flex items-center px-6 py-3 bg-white/20 backdrop-blur-sm text-white rounded-full text-sm font-semibold mb-8" data-id="cta-badge">
+            <i data-lucide="rocket" class="w-5 h-5 mr-2" data-id="cta-badge-icon"></i>
+            Ready to Transform Your Business?
+          </div>
+          
+          <h2 class="text-4xl lg:text-7xl font-bold text-white mb-8 leading-tight" data-id="final-cta-title">
+            Let's Create Your <span class="text-yellow-300">Success Story</span>
+          </h2>
+          
+          <p class="text-xl md:text-2xl text-white/90 mb-12 leading-relaxed max-w-4xl mx-auto" data-id="final-cta-subtitle">
+            Get a free strategy consultation and discover how we can help you achieve remarkable growth 
+            through data-driven digital marketing that delivers real results.
+          </p>
+          
+          <div class="flex flex-col sm:flex-row gap-6 justify-center mb-16" data-id="final-cta-buttons">
+            <a 
+              href="contact.html" 
+              class="group relative inline-flex items-center px-12 py-6 bg-white text-primary-600 font-bold text-xl rounded-2xl hover:bg-gray-50 hover:shadow-2xl hover:scale-105 transition-all duration-300 overflow-hidden"
+              data-id="final-cta-primary"
+            >
+              <div class="absolute inset-0 bg-gradient-to-r from-primary-50 to-secondary-50 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+              <span class="relative" data-id="final-cta-primary-text">Get Free Strategy Session</span>
+              <i data-lucide="arrow-right" class="relative ml-3 w-6 h-6 group-hover:translate-x-1 transition-transform" data-id="final-cta-primary-arrow"></i>
+            </a>
+            <a 
+              href="tel:+1234567890" 
+              class="inline-flex items-center px-12 py-6 border-2 border-white text-white font-bold text-xl rounded-2xl hover:bg-white hover:text-primary-600 transition-all duration-300"
+              data-id="final-cta-secondary"
+            >
+              <i data-lucide="phone" class="mr-3 w-6 h-6" data-id="final-cta-phone-icon"></i>
+              <span data-id="final-cta-secondary-text">Call Now: (123) 456-7890</span>
+            </a>
+          </div>
+
+          <!-- Enhanced Trust Indicators -->
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-8 pt-12 border-t border-white/20" data-id="final-cta-trust">
+            <div class="flex flex-col items-center text-white/90 group" data-id="trust-1">
+              <div class="w-16 h-16 bg-white/20 backdrop-blur-sm rounded-2xl flex items-center justify-center mb-4 group-hover:scale-110 transition-transform duration-300" data-id="trust-1-icon-bg">
+                <i data-lucide="shield-check" class="w-8 h-8" data-id="trust-1-icon"></i>
+              </div>
+              <div class="font-bold text-lg" data-id="trust-1-title">100% Satisfaction</div>
+              <div class="text-sm" data-id="trust-1-text">Money-Back Guarantee</div>
+            </div>
+            <div class="flex flex-col items-center text-white/90 group" data-id="trust-2">
+              <div class="w-16 h-16 bg-white/20 backdrop-blur-sm rounded-2xl flex items-center justify-center mb-4 group-hover:scale-110 transition-transform duration-300" data-id="trust-2-icon-bg">
+                <i data-lucide="clock" class="w-8 h-8" data-id="trust-2-icon"></i>
+              </div>
+              <div class="font-bold text-lg" data-id="trust-2-title">Free 30-Day Trial</div>
+              <div class="text-sm" data-id="trust-2-text">No Long-Term Contracts</div>
+            </div>
+            <div class="flex flex-col items-center text-white/90 group" data-id="trust-3">
+              <div class="w-16 h-16 bg-white/20 backdrop-blur-sm rounded-2xl flex items-center justify-center mb-4 group-hover:scale-110 transition-transform duration-300" data-id="trust-3-icon-bg">
+                <i data-lucide="award" class="w-8 h-8" data-id="trust-3-icon"></i>
+              </div>
+              <div class="font-bold text-lg" data-id="trust-3-title">Award-Winning</div>
+              <div class="text-sm" data-id="trust-3-text">Expert Team</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="footer-container" data-source="components/footer.html"></div>
+
+  <!-- Enhanced Back to Top Button -->
+  <button 
+    id="back-to-top" 
+    class="fixed bottom-8 right-8 w-14 h-14 bg-gradient-to-r from-primary-500 to-secondary-500 text-white rounded-full shadow-xl hover:shadow-2xl hover:scale-110 transition-all duration-300 opacity-0 invisible z-40 group"
+    data-id="back-to-top"
+  >
+    <i data-lucide="chevron-up" class="w-7 h-7 mx-auto group-hover:-translate-y-1 transition-transform" data-id="back-to-top-icon"></i>
+  </button>
+
+  <script type="module">
+    import { loadComponent } from './scripts/components/loader.js';
+    import { initializeAnimations } from './scripts/animations.js';
+    
+    // Enhanced loading screen animation
+    window.addEventListener('load', () => {
+      const loadingScreen = document.getElementById('loading-screen');
+      const loadingBar = document.getElementById('loading-bar');
+      
+      // Animate loading bar
+      let progress = 0;
+      const loadingInterval = setInterval(() => {
+        progress += Math.random() * 20;
+        if (progress >= 100) {
+          progress = 100;
+          clearInterval(loadingInterval);
+          
+          // Hide loading screen after completion
+          setTimeout(() => {
+            loadingScreen.style.opacity = '0';
+            loadingScreen.style.transform = 'scale(0.95)';
+            setTimeout(() => {
+              loadingScreen.style.display = 'none';
+            }, 500);
+          }, 500);
+        }
+        loadingBar.style.width = progress + '%';
+      }, 100);
+    });
+    
+    // Load shared components
+    await loadComponent('#navbar-container');
+    await loadComponent('#footer-container');
+    
+    // Initialize icons and animations
+    lucide.createIcons();
+    initializeAnimations();
+
+    // Enhanced back to top functionality
+    const backToTopBtn = document.getElementById('back-to-top');
+    
+    window.addEventListener('scroll', () => {
+      const scrollPercent = (window.scrollY / (document.documentElement.scrollHeight - window.innerHeight)) * 100;
+      
+      if (window.scrollY > 500) {
+        backToTopBtn.classList.remove('opacity-0', 'invisible');
+        backToTopBtn.classList.add('opacity-100', 'visible');
+      } else {
+        backToTopBtn.classList.add('opacity-0', 'invisible');
+        backToTopBtn.classList.remove('opacity-100', 'visible');
+      }
+    });
+
+    backToTopBtn.addEventListener('click', () => {
+      window.scrollTo({
+        top: 0,
+        behavior: 'smooth'
+      });
+    });
+
+    // Enhanced service card interactions
+    const serviceCards = document.querySelectorAll('[data-id^="service-"]');
+    serviceCards.forEach(card => {
+      card.addEventListener('mouseenter', () => {
+        card.style.transform = 'translateY(-12px) scale(1.02)';
+        card.style.boxShadow = '0 25px 50px rgba(0, 0, 0, 0.15)';
+      });
+      
+      card.addEventListener('mouseleave', () => {
+        card.style.transform = 'translateY(0) scale(1)';
+        card.style.boxShadow = '';
+      });
+    });
+
+    // Enhanced CTA button ripple effects
+    const ctaButtons = document.querySelectorAll('[data-id*="cta"]');
+    ctaButtons.forEach(button => {
+      button.addEventListener('click', function(e) {
+        const ripple = document.createElement('span');
+        const rect = this.getBoundingClientRect();
+        const size = Math.max(rect.width, rect.height);
+        const x = e.clientX - rect.left - size / 2;
+        const y = e.clientY - rect.top - size / 2;
+        
+        ripple.style.cssText = `
+          position: absolute;
+          width: ${size}px;
+          height: ${size}px;
+          left: ${x}px;
+          top: ${y}px;
+          background: rgba(255, 255, 255, 0.6);
+          border-radius: 50%;
+          transform: scale(0);
+          animation: ripple 0.6s ease-out;
+          pointer-events: none;
+          z-index: 10;
+        `;
+        
+        this.style.position = 'relative';
+        this.style.overflow = 'hidden';
+        this.appendChild(ripple);
+        
+        setTimeout(() => ripple.remove(), 600);
+      });
+    });
+
+    // Enhanced counter animation
+    const observerOptions = {
+      threshold: 0.3,
+      rootMargin: '0px 0px -100px 0px'
+    };
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          const numbers = entry.target.querySelectorAll('[data-id*="stat-"][data-id*="-number"]');
+          numbers.forEach(numberEl => {
+            const finalValue = numberEl.textContent;
+            const isPercentage = finalValue.includes('%');
+            const isPlus = finalValue.includes('+');
+            const isMoney = finalValue.includes('$');
+            const isMillion = finalValue.includes('M');
+            const isKilo = finalValue.includes('K');
+            const isSlash = finalValue.includes('/');
+            
+            let num = parseInt(finalValue.replace(/[^\d]/g, ''));
+            let currentValue = 0;
+            const increment = num / 60;
+            
+            const timer = setInterval(() => {
+              currentValue += increment;
+              if (currentValue >= num) {
+                currentValue = num;
+                clearInterval(timer);
+              }
+              
+              let displayValue = Math.floor(currentValue);
+              if (isMoney && isMillion) displayValue = (displayValue / 1000).toFixed(1) + 'M';
+              else if (isMoney) displayValue = '$' + displayValue;
+              else if (isKilo) displayValue = (displayValue / 1000).toFixed(0) + 'K';
+              else if (isMillion) displayValue = (displayValue / 1000).toFixed(1) + 'M';
+              if (isPercentage) displayValue += '%';
+              if (isPlus && !isMoney && !isMillion) displayValue += '+';
+              if (isSlash) displayValue += '/7';
+              
+              numberEl.textContent = displayValue;
+            }, 30);
+          });
+          
+          observer.unobserve(entry.target);
+        }
+      });
+    }, observerOptions);
+
+    // Observe stats sections
+    const statsElements = document.querySelectorAll('[data-id*="stat"]');
+    statsElements.forEach(el => observer.observe(el));
+
+    // Enhanced parallax effects
+    window.addEventListener('scroll', () => {
+      const scrolled = window.pageYOffset;
+      const rate = scrolled * -0.5;
+      
+      // Hero shapes parallax
+      const shapes = document.querySelectorAll('[data-id^="shape-"]');
+      shapes.forEach((shape, index) => {
+        const speed = 0.2 + (index * 0.1);
+        shape.style.transform = `translateY(${scrolled * speed}px) rotate(${scrolled * 0.02}deg)`;
+      });
+      
+      // Floating elements
+      const floatingElements = document.querySelectorAll('[data-id^="floating-"]');
+      floatingElements.forEach((element, index) => {
+        const speed = 0.3 + (index * 0.1);
+        element.style.transform = `translateY(${scrolled * speed}px)`;
+      });
+    });
+
+    // Add ripple animation styles
+    if (!document.querySelector('#ripple-styles')) {
+      const style = document.createElement('style');
+      style.id = 'ripple-styles';
+      style.textContent = `
+        @keyframes ripple {
+          0% { transform: scale(0); opacity: 1; }
+          100% { transform: scale(4); opacity: 0; }
+        }
+      `;
+      document.head.appendChild(style);
+    }
+
+    // Enhanced intersection observer for scroll animations
+    const fadeElements = document.querySelectorAll('[data-id]');
+    const fadeObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.style.opacity = '1';
+          entry.target.style.transform = 'translateY(0)';
+        }
+      });
+    }, { threshold: 0.1 });
+
+    fadeElements.forEach(el => {
+      if (!el.classList.contains('animate-slide-up') && !el.classList.contains('animate-fade-in')) {
+        el.style.opacity = '0';
+        el.style.transform = 'translateY(30px)';
+        el.style.transition = 'all 0.6s ease-out';
+        fadeObserver.observe(el);
+      }
+    });
+  </script>
+</body>
+</html>

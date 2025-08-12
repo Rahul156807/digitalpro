@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us - DigitalCraft</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://use.typekit.net/yjp3aho.css">
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <style>
+    * { font-family: "sofia-pro", sans-serif; }
+  </style>
+</head>
+<body class="bg-white">
+  <!-- Navigation -->
+  <div id="navbar-container" data-source="components/navbar.html"></div>
+
+  <!-- Contact Hero -->
+  <section class="pt-24 pb-16 bg-gradient-to-br from-blue-900 via-purple-900 to-indigo-900" data-id="contact-hero">
+    <div class="container mx-auto px-4 text-center">
+      <h1 class="text-4xl md:text-6xl font-bold text-white mb-6" data-id="contact-hero-title">
+        Let's Grow Your Business Together
+      </h1>
+      <p class="text-xl text-gray-200 max-w-3xl mx-auto mb-8" data-id="contact-hero-subtitle">
+        Ready to take your digital marketing to the next level? Get in touch with our team of experts for a free consultation and custom strategy.
+      </p>
+      <div class="flex flex-wrap justify-center gap-4 text-white">
+        <div class="flex items-center space-x-2" data-id="hero-phone">
+          <i data-lucide="phone" class="w-5 h-5"></i>
+          <span>+1 (555) 123-4567</span>
+        </div>
+        <div class="flex items-center space-x-2" data-id="hero-email">
+          <i data-lucide="mail" class="w-5 h-5"></i>
+          <span>hello@digitalcraft.com</span>
+        </div>
+        <div class="flex items-center space-x-2" data-id="hero-response">
+          <i data-lucide="clock" class="w-5 h-5"></i>
+          <span>24-hour response time</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Form & Info -->
+  <section class="py-20 bg-white" data-id="contact-main">
+    <div class="container mx-auto px-4">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-16">
+        <!-- Contact Form -->
+        <div data-id="contact-form-section">
+          <h2 class="text-3xl font-bold text-gray-900 mb-8" data-id="form-title">Send Us a Message</h2>
+          
+          <form id="main-contact-form" class="space-y-6">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+              <div>
+                <label class="block text-sm font-semibold text-gray-700 mb-2" data-id="label-first-name">First Name *</label>
+                <input type="text" name="firstName" required 
+                       class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-colors"
+                       data-id="input-first-name">
+              </div>
+              <div>
+                <label class="block text-sm font-semibold text-gray-700 mb-2" data-id="label-last-name">Last Name *</label>
+                <input type="text" name="lastName" required 
+                       class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-colors"
+                       data-id="input-last-name">
+              </div>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+              <div>
+                <label class="block text-sm font-semibold text-gray-700 mb-2" data-id="label-email-main">Email Address *</label>
+                <input type="email" name="email" required 
+                       class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-colors"
+                       data-id="input-email-main">
+              </div>
+              <div>
+                <label class="block text-sm font-semibold text-gray-700 mb-2" data-id="label-phone-main">Phone Number</label>
+                <input type="tel" name="phone" 
+                       class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-colors"
+                       data-id="input-phone-main">
+              </div>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+              <div>
+                <label class="block text-sm font-semibold text-gray-700 mb-2" data-id="label-company-main">Company Name</label>
+                <input type="text" name="company" 
+                       class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-colors"
+                       data-id="input-company-main">
+              </div>
+              <div>
+                <label class="block text-sm font-semibold text-gray-700 mb-2" data-id="label-website">Website URL</label>
+                <input type="url" name="website" 
+                       class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-colors"
+                       placeholder="https://yourwebsite.com"
+                       data-id="input-website">
+              </div>
+            </div>
+            
+            <div>
+              <label class="block text-sm font-semibold text-gray-700 mb-2" data-id="label-service-main">Services Needed (Select all that apply)</label>
+              <div class="grid grid-cols-2 md:grid-cols-3 gap-3 mt-3">
+                <label class="flex items-center space-x-2 cursor-pointer">
+                  <input type="checkbox" name="services[]" value="seo" class="rounded border-gray-300 text-blue-600 focus:ring-blue-500">
+                  <span class="text-sm text-gray-700">SEO</span>
+                </label>
+                <label class="flex items-center space-x-2 cursor-pointer">
+                  <input type="checkbox" name="services[]" value="ppc" class="rounded border-gray-300 text-blue-600 focus:ring-blue-500">
+                  <span class="text-sm text-gray-700">PPC Advertising</span>
+                </label>
+                <label class="flex items-center space-x-2 cursor-pointer">
+                  <input type="checkbox" name="services[]" value="social" class="rounded border-gray-300 text-blue-600 focus:ring-blue-500">
+                  <span class="text-sm text-gray-700">Social Media</span>
+                </label>
+                <label class="flex items-center space-x-2 cursor-pointer">
+                  <input type="checkbox" name="services[]" value="content" class="rounded border-gray-300 text-blue-600 focus:ring-blue-500">
+                  <span class="text-sm text-gray-700">Content Marketing</span>
+                </label>
+                <label class="flex items-center space-x-2 cursor-pointer">
+                  <input type="checkbox" name="services[]" value="web" class="rounded border-gray-300 text-blue-600 focus:ring-blue-500">
+                  <span class="text-sm text-gray-700">Web Development</span>
+                </label>
+                <label class="flex items-center space-x-2 cursor-pointer">
+                  <input type="checkbox" name="services[]" value="analytics" class="rounded border-gray-300 text-blue-600 focus:ring-blue-500">
+                  <span class="text-sm text-gray-700">Analytics</span>
+                </label>
+              </div>
+            </div>
+            
+            <div>
+              <label class="block text-sm font-semibold text-gray-700 mb-2" data-id="label-budget-main">Monthly Marketing Budget</label>
+              <select name="budget" 
+                      class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-colors"
+                      data-id="select-budget-main">
+                <option value="">Select your budget range</option>
+                <option value="under-2k">Under $2,000</option>
+                <option value="2k-5k">$2,000 - $5,000</option>
+                <option value="5k-10k">$5,000 - $10,000</option>
+                <option value="10k-25k">$10,000 - $25,000</option>
+                <option value="25k-50k">$25,000 - $50,000</option>
+                <option value="over-50k">Over $50,000</option>
+              </select>
+            </div>
+            
+            <div>
+              <label class="block text-sm font-semibold text-gray-700 mb-2" data-id="label-timeline">Project Timeline</label>
+              <select name="timeline" 
+                      class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-colors"
+                      data-id="select-timeline">
+                <option value="">When would you like to start?</option>
+                <option value="immediately">Immediately</option>
+                <option value="1-month">Within 1 month</option>
+                <option value="2-3-months">2-3 months</option>
+                <option value="3-6-months">3-6 months</option>
+                <option value="planning">Still planning</option>
+              </select>
+            </div>
+            
+            <div>
+              <label class="block text-sm font-semibold text-gray-700 mb-2" data-id="label-message-main">Tell us about your project and goals *</label>
+              <textarea name="message" rows="5" required 
+                        class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-colors"
+                        placeholder="Describe your business, current marketing challenges, goals you want to achieve, and any specific questions you have for us..."
+                        data-id="textarea-message-main"></textarea>
+            </div>
+            
+            <div>
+              <label class="flex items-start space-x-3 cursor-pointer" data-id="marketing-consent">
+                <input type="checkbox" name="marketing_consent" class="mt-1 rounded border-gray-300 text-blue-600 focus:ring-blue-500">
+                <span class="text-sm text-gray-600">I agree to receive marketing communications from DigitalCraft. You can unsubscribe at any time.</span>
+              </label>
+            </div>
+            
+            <button type="submit" 
+                    class="w-full bg-gradient-to-r from-cyan-500 to-blue-600 hover:from-cyan-600 hover:to-blue-700 text-white px-8 py-4 rounded-lg font-semibold text-lg transition-all duration-300 transform hover:scale-105 shadow-xl"
+                    data-id="main-submit-button">
+              Send My Message & Get Free Consultation
+            </button>
+            
+            <p class="text-sm text-gray-500 text-center" data-id="privacy-notice-main">
+              We respect your privacy and will never share your information with third parties. Read our <a href="privacy.html" class="text-blue-600 hover:underline">Privacy Policy</a>.
+            </p>
+          </form>
+        </div>
+
+        <!-- Contact Information -->
+        <div data-id="contact-info-section">
+          <h2 class="text-3xl font-bold text-gray-900 mb-8" data-id="info-title">Get in Touch</h2>
+          
+          <div class="space-y-8">
+            <!-- Contact Details -->
+            <div class="bg-gray-50 rounded-2xl p-8" data-id="contact-details">
+              <h3 class="text-xl font-bold text-gray-900 mb-6" data-id="details-title">Contact Information</h3>
+              
+              <div class="space-y-6">
+                <div class="flex items-start space-x-4" data-id="phone-info">
+                  <div class="w-12 h-12 bg-blue-100 rounded-lg flex items-center justify-center flex-shrink-0">
+                    <i data-lucide="phone" class="w-6 h-6 text-blue-600"></i>
+                  </div>
+                  <div>
+                    <h4 class="font-semibold text-gray-900 mb-1">Phone</h4>
+                    <p class="text-gray-600">+1 (555) 123-4567</p>
+                    <p class="text-sm text-gray-500">Mon-Fri: 9AM-6PM EST</p>
+                  </div>
+                </div>
+                
+                <div class="flex items-start space-x-4" data-id="email-info">
+                  <div class="w-12 h-12 bg-green-100 rounded-lg flex items-center justify-center flex-shrink-0">
+                    <i data-lucide="mail" class="w-6 h-6 text-green-600"></i>
+                  </div>
+                  <div>
+                    <h4 class="font-semibold text-gray-900 mb-1">Email</h4>
+                    <p class="text-gray-600">hello@digitalcraft.com</p>
+                    <p class="text-sm text-gray-500">24-hour response time</p>
+                  </div>
+                </div>
+                
+                <div class="flex items-start space-x-4" data-id="address-info">
+                  <div class="w-12 h-12 bg-purple-100 rounded-lg flex items-center justify-center flex-shrink-0">
+                    <i data-lucide="map-pin" class="w-6 h-6 text-purple-600"></i>
+                  </div>
+                  <div>
+                    <h4 class="font-semibold text-gray-900 mb-1">Office</h4>
+                    <p class="text-gray-600">123 Digital Avenue<br>Tech City, TC 12345</p>
+                    <p class="text-sm text-gray-500">By appointment only</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Office Hours -->
+            <div class="bg-gradient-to-br from-blue-50 to-cyan-50 rounded-2xl p-8" data-id="office-hours">
+              <h3 class="text-xl font-bold text-gray-900 mb-6" data-id="hours-title">Office Hours</h3>
+              
+              <div class="space-y-3 text-gray-700">
+                <div class="flex justify-between" data-id="hours-monday">
+                  <span>Monday - Friday</span>
+                  <span class="font-medium">9:00 AM - 6:00 PM</span>
+                </div>
+                <div class="flex justify-between" data-id="hours-saturday">
+                  <span>Saturday</span>
+                  <span class="font-medium">10:00 AM - 4:00 PM</span>
+                </div>
+                <div class="flex justify-between" data-id="hours-sunday">
+                  <span>Sunday</span>
+                  <span class="font-medium">Closed</span>
+                </div>
+              </div>
+              
+              <div class="mt-6 p-4 bg-white/70 rounded-lg" data-id="emergency-contact">
+                <p class="text-sm text-gray-600">
+                  <strong>Emergency Support:</strong> For urgent issues, call +1 (555) 123-4567 and press 1. Our on-call team is available 24/7 for existing clients.
+                </p>
+              </div>
+            </div>
+
+            <!-- Social Media -->
+            <div class="bg-gray-900 rounded-2xl p-8 text-white" data-id="social-section">
+              <h3 class="text-xl font-bold mb-6" data-id="social-title">Follow Us</h3>
+              <p class="text-gray-300 mb-6" data-id="social-description">
+                Stay updated with the latest digital marketing tips and industry news.
+              </p>
+              
+              <div class="flex space-x-4" data-id="social-links-contact">
+                <a href="#" class="w-12 h-12 bg-gray-800 rounded-lg flex items-center justify-center hover:bg-blue-600 transition-colors" data-id="social-facebook-contact">
+                  <i data-lucide="facebook" class="w-6 h-6"></i>
+                </a>
+                <a href="#" class="w-12 h-12 bg-gray-800 rounded-lg flex items-center justify-center hover:bg-cyan-500 transition-colors" data-id="social-twitter-contact">
+                  <i data-lucide="twitter" class="w-6 h-6"></i>
+                </a>
+                <a href="#" class="w-12 h-12 bg-gray-800 rounded-lg flex items-center justify-center hover:bg-blue-700 transition-colors" data-id="social-linkedin-contact">
+                  <i data-lucide="linkedin" class="w-6 h-6"></i>
+                </a>
+                <a href="#" class="w-12 h-12 bg-gray-800 rounded-lg flex items-center justify-center hover:bg-pink-600 transition-colors" data-id="social-instagram-contact">
+                  <i data-lucide="instagram" class="w-6 h-6"></i>
+                </a>
+                <a href="#" class="w-12 h-12 bg-gray-800 rounded-lg flex items-center justify-center hover:bg-red-600 transition-colors" data-id="social-youtube-contact">
+                  <i data-lucide="youtube" class="w-6 h-6"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ Section -->
+  <section class="py-20 bg-gray-50" data-id="faq-section">
+    <div class="container mx-auto px-4">
+      <div class="text-center mb-16">
+        <h2 class="text-4xl font-bold text-gray-900 mb-4" data-id="faq-title">Frequently Asked Questions</h2>
+        <p class="text-xl text-gray-600 max-w-2xl mx-auto" data-id="faq-subtitle">
+          Get answers to common questions about our services and process
+        </p>
+      </div>
+
+      <div class="max-w-4xl mx-auto space-y-4" data-id="faq-container">
+        <!-- FAQ Item 1 -->
+        <div class="bg-white rounded-lg shadow-sm border border-gray-200" data-id="faq-item-1">
+          <button class="w-full px-6 py-4 text-left flex justify-between items-center hover:bg-gray-50 transition-colors faq-trigger" 
+                  data-id="faq-trigger-1">
+            <span class="font-semibold text-gray-900">How long does it take to see results from digital marketing?</span>
+            <i data-lucide="chevron-down" class="w-5 h-5 text-gray-400 transform transition-transform faq-icon"></i>
+          </button>
+          <div class="px-6 pb-4 hidden faq-content" data-id="faq-content-1">
+            <p class="text-gray-600">Results timeline varies by service: PPC campaigns can show results within days, SEO typically takes 3-6 months, social media growth happens in 2-3 months, and content marketing builds momentum over 6-12 months. We provide regular reports so you can track progress every step of the way.</p>
+          </div>
+        </div>
+
+        <!-- FAQ Item 2 -->
+        <div class="bg-white rounded-lg shadow-sm border border-gray-200" data-id="faq-item-2">
+          <button class="w-full px-6 py-4 text-left flex justify-between items-center hover:bg-gray-50 transition-colors faq-trigger" 
+                  data-id="faq-trigger-2">
+            <span class="font-semibold text-gray-900">What's included in your digital marketing services?</span>
+            <i data-lucide="chevron-down" class="w-5 h-5 text-gray-400 transform transition-transform faq-icon"></i>
+          </button>
+          <div class="px-6 pb-4 hidden faq-content" data-id="faq-content-2">
+            <p class="text-gray-600">Our comprehensive services include: SEO optimization, PPC campaign management, social media marketing, content creation, web development, analytics & reporting, and ongoing strategy optimization. Each service is customized to your specific business goals and industry.</p>
+          </div>
+        </div>
+
+        <!-- FAQ Item 3 -->
+        <div class="bg-white rounded-lg shadow-sm border border-gray-200" data-id="faq-item-3">
+          <button class="w-full px-6 py-4 text-left flex justify-between items-center hover:bg-gray-50 transition-colors faq-trigger" 
+                  data-id="faq-trigger-3">
+            <span class="font-semibold text-gray-900">Do you work with small businesses or only large companies?</span>
+            <i data-lucide="chevron-down" class="w-5 h-5 text-gray-400 transform transition-transform faq-icon"></i>
+          </button>
+          <div class="px-6 pb-4 hidden faq-content" data-id="faq-content-3">
+            <p class="text-gray-600">We work with businesses of all sizes, from startups and small local businesses to large enterprises. Our strategies and pricing are scalable to match your budget and growth stage. We believe every business deserves access to professional digital marketing.</p>
+          </div>
+        </div>
+
+        <!-- FAQ Item 4 -->
+        <div class="bg-white rounded-lg shadow-sm border border-gray-200" data-id="faq-item-4">
+          <button class="w-full px-6 py-4 text-left flex justify-between items-center hover:bg-gray-50 transition-colors faq-trigger" 
+                  data-id="faq-trigger-4">
+            <span class="font-semibold text-gray-900">How do you measure and report on campaign performance?</span>
+            <i data-lucide="chevron-down" class="w-5 h-5 text-gray-400 transform transition-transform faq-icon"></i>
+          </button>
+          <div class="px-6 pb-4 hidden faq-content" data-id="faq-content-4">
+            <p class="text-gray-600">We use advanced analytics tools to track key metrics like traffic, conversions, ROI, and ranking improvements. You'll receive monthly detailed reports plus access to real-time dashboards. We focus on metrics that directly impact your business goals, not just vanity numbers.</p>
+          </div>
+        </div>
+
+        <!-- FAQ Item 5 -->
+        <div class="bg-white rounded-lg shadow-sm border border-gray-200" data-id="faq-item-5">
+          <button class="w-full px-6 py-4 text-left flex justify-between items-center hover:bg-gray-50 transition-colors faq-trigger" 
+                  data-id="faq-trigger-5">
+            <span class="font-semibold text-gray-900">What makes DigitalCraft different from other agencies?</span>
+            <i data-lucide="chevron-down" class="w-5 h-5 text-gray-400 transform transition-transform faq-icon"></i>
+          </button>
+          <div class="px-6 pb-4 hidden faq-content" data-id="faq-content-5">
+            <p class="text-gray-600">Our data-driven approach, transparent reporting, and dedicated account management set us apart. We don't believe in one-size-fits-all solutions - every strategy is custom-built for your business. Plus, our team consists of certified experts with proven track records in their specialties.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <div id="footer-container" data-source="components/footer.html"></div>
+
+  <script type="module">
+    import { loadComponent } from './scripts/components/loader.js';
+    import { initScrollAnimations } from './scripts/animations.js';
+    
+    // Load components
+    loadComponent('#navbar-container');
+    loadComponent('#footer-container');
+    
+    // Initialize animations
+    initScrollAnimations();
+    
+    // Initialize contact form
+    initMainContactForm();
+    
+    // Initialize FAQ
+    initFAQ();
+    
+    // Initialize icons
+    lucide.createIcons();
+    
+    function initMainContactForm() {
+      const form = document.getElementById('main-contact-form');
+      if (!form) return;
+      
+      form.addEventListener('submit', function(e) {
+        e.preventDefault();
+        
+        const formData = new FormData(form);
+        const data = Object.fromEntries(formData.entries());
+        
+        // Handle checkbox arrays
+        const services = Array.from(form.querySelectorAll('input[name="services[]"]:checked')).map(cb => cb.value);
+        data.services = services;
+        
+        // Validate required fields
+        if (!data.firstName || !data.lastName || !data.email || !data.message) {
+          showNotification('Please fill in all required fields', 'error');
+          return;
+        }
+        
+        // Validate email
+        if (!isValidEmail(data.email)) {
+          showNotification('Please enter a valid email address', 'error');
+          return;
+        }
+        
+        // Show loading state
+        const submitBtn = form.querySelector('[data-id="main-submit-button"]');
+        const originalText = submitBtn.textContent;
+        submitBtn.textContent = 'Sending...';
+        submitBtn.disabled = true;
+        
+        // Simulate form submission
+        setTimeout(() => {
+          form.reset();
+          showNotification('Thank you! We\'ll contact you within 24 hours with your free consultation details.', 'success');
+          
+          // Reset button
+          submitBtn.textContent = originalText;
+          submitBtn.disabled = false;
+          
+          console.log('Contact form submission:', data);
+        }, 2000);
+      });
+    }
+    
+    function initFAQ() {
+      const triggers = document.querySelectorAll('.faq-trigger');
+      
+      triggers.forEach(trigger => {
+        trigger.addEventListener('click', function() {
+          const content = this.nextElementSibling;
+          const icon = this.querySelector('.faq-icon');
+          
+          // Close all other FAQs
+          triggers.forEach(otherTrigger => {
+            if (otherTrigger !== this) {
+              const otherContent = otherTrigger.nextElementSibling;
+              const otherIcon = otherTrigger.querySelector('.faq-icon');
+              
+              otherContent.classList.add('hidden');
+              otherIcon.style.transform = 'rotate(0deg)';
+            }
+          });
+          
+          // Toggle current FAQ
+          content.classList.toggle('hidden');
+          
+          if (content.classList.contains('hidden')) {
+            icon.style.transform = 'rotate(0deg)';
+          } else {
+            icon.style.transform = 'rotate(180deg)';
+          }
+        });
+      });
+    }
+    
+    function showNotification(message, type = 'info') {
+      const notification = document.createElement('div');
+      notification.className = `fixed top-4 right-4 z-50 p-4 rounded-lg shadow-lg transform transition-all duration-300 translate-x-full max-w-md`;
+      
+      if (type === 'success') {
+        notification.className += ' bg-green-500 text-white';
+      } else if (type === 'error') {
+        notification.className += ' bg-red-500 text-white';
+      } else {
+        notification.className += ' bg-blue-500 text-white';
+      }
+      
+      notification.innerHTML = `
+        <div class="flex items-start space-x-3">
+          <div class="flex-shrink-0 mt-0.5">
+            ${type === 'success' ? '<i data-lucide="check-circle" class="w-5 h-5"></i>' : 
+              type === 'error' ? '<i data-lucide="alert-circle" class="w-5 h-5"></i>' : 
+              '<i data-lucide="info" class="w-5 h-5"></i>'}
+          </div>
+          <p class="font-medium flex-1">${message}</p>
+          <button class="flex-shrink-0 text-white/80 hover:text-white ml-4" onclick="this.parentElement.parentElement.remove()">
+            <i data-lucide="x" class="w-4 h-4"></i>
+          </button>
+        </div>
+      `;
+      
+      document.body.appendChild(notification);
+      lucide.createIcons();
+      
+      setTimeout(() => notification.classList.remove('translate-x-full'), 100);
+      setTimeout(() => {
+        notification.classList.add('translate-x-full');
+        setTimeout(() => notification.remove(), 300);
+      }, 5000);
+    }
+    
+    function isValidEmail(email) {
+      return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+    }
+  </script>
+</body>
+</html>

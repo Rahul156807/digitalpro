@@ -1,0 +1,746 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio - DigitalPro Marketing</title>
+  <meta name="description" content="Explore our successful digital marketing campaigns and projects. See how we've helped businesses achieve remarkable growth.">
+  <link rel="stylesheet" href="https://use.typekit.net/yjp3aho.css">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            'sofia': ['sofia-pro', 'sans-serif'],
+          },
+          colors: {
+            primary: {
+              50: '#f0f9ff',
+              100: '#e0f2fe',
+              500: '#3b82f6',
+              600: '#2563eb',
+              700: '#1d4ed8',
+            },
+            secondary: {
+              50: '#fdf4ff',
+              100: '#fae8ff',
+              500: '#a855f7',
+              600: '#9333ea',
+              700: '#7c3aed',
+            },
+            accent: {
+              50: '#ecfeff',
+              100: '#cffafe',
+              500: '#06b6d4',
+              600: '#0891b2',
+              700: '#0e7490',
+            }
+          },
+          animation: {
+            'fade-in': 'fadeIn 0.5s ease-in-out',
+            'slide-up': 'slideUp 0.6s ease-out',
+            'bounce-slow': 'bounce 2s infinite',
+            'pulse-slow': 'pulse 3s infinite',
+          },
+          keyframes: {
+            fadeIn: {
+              '0%': { opacity: '0' },
+              '100%': { opacity: '1' },
+            },
+            slideUp: {
+              '0%': { transform: 'translateY(30px)', opacity: '0' },
+              '100%': { transform: 'translateY(0)', opacity: '1' },
+            },
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="font-sofia bg-white">
+  <div id="navbar-container" data-source="components/navbar.html"></div>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="relative pt-24 pb-20 lg:py-32 bg-gradient-to-br from-primary-50 via-white to-secondary-50 overflow-hidden" data-id="portfolio-hero">
+      <!-- Animated Background -->
+      <div class="absolute inset-0 opacity-5" data-id="hero-pattern">
+        <svg class="w-full h-full" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+          <defs>
+            <pattern id="grid" width="10" height="10" patternUnits="userSpaceOnUse">
+              <path d="M 10 0 L 0 0 0 10" fill="none" stroke="currentColor" stroke-width="0.5"/>
+            </pattern>
+          </defs>
+          <rect width="100%" height="100%" fill="url(#grid)" />
+        </svg>
+      </div>
+
+      <div class="container mx-auto px-6 lg:px-8 relative z-10">
+        <div class="max-w-4xl mx-auto text-center animate-slide-up">
+          <div class="inline-flex items-center px-4 py-2 bg-primary-100 text-primary-700 rounded-full text-sm font-medium mb-6" data-id="portfolio-badge">
+            <i data-lucide="folder" class="w-4 h-4 mr-2" data-id="portfolio-badge-icon"></i>
+            500+ Successful Projects
+          </div>
+          
+          <h1 class="text-4xl lg:text-6xl font-bold text-gray-900 mb-6 leading-tight" data-id="portfolio-hero-title">
+            Our Success 
+            <span class="text-transparent bg-clip-text bg-gradient-to-r from-primary-500 to-secondary-500" data-id="portfolio-hero-gradient">
+              Stories
+            </span>
+          </h1>
+          
+          <p class="text-xl text-gray-600 mb-8 leading-relaxed max-w-3xl mx-auto" data-id="portfolio-hero-description">
+            Discover how we've helped businesses transform their digital presence and achieve 
+            remarkable growth through strategic marketing solutions that deliver real results.
+          </p>
+          
+          <div class="flex flex-wrap justify-center gap-6" data-id="portfolio-hero-stats">
+            <div class="text-center" data-id="hero-stat-1">
+              <div class="text-3xl font-bold text-primary-500 mb-1" data-id="hero-stat-1-number">500+</div>
+              <div class="text-sm text-gray-600" data-id="hero-stat-1-label">Projects Completed</div>
+            </div>
+            <div class="text-center" data-id="hero-stat-2">
+              <div class="text-3xl font-bold text-secondary-500 mb-1" data-id="hero-stat-2-number">250%</div>
+              <div class="text-sm text-gray-600" data-id="hero-stat-2-label">Average ROI Increase</div>
+            </div>
+            <div class="text-center" data-id="hero-stat-3">
+              <div class="text-3xl font-bold text-accent-500 mb-1" data-id="hero-stat-3-number">98%</div>
+              <div class="text-sm text-gray-600" data-id="hero-stat-3-label">Client Satisfaction</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Filter Section -->
+    <section class="py-12 bg-white sticky top-16 z-40 border-b border-gray-100" data-id="portfolio-filters">
+      <div class="container mx-auto px-6 lg:px-8">
+        <div class="flex flex-wrap justify-center gap-4" data-id="filter-buttons">
+          <button 
+            class="filter-btn active px-6 py-3 rounded-full font-medium transition-all duration-300 bg-primary-500 text-white" 
+            data-filter="all"
+            data-id="filter-all"
+          >
+            All Projects
+          </button>
+          <button 
+            class="filter-btn px-6 py-3 rounded-full font-medium transition-all duration-300 bg-gray-100 text-gray-600 hover:bg-gray-200" 
+            data-filter="web-design"
+            data-id="filter-web"
+          >
+            Web Design
+          </button>
+          <button 
+            class="filter-btn px-6 py-3 rounded-full font-medium transition-all duration-300 bg-gray-100 text-gray-600 hover:bg-gray-200" 
+            data-filter="seo"
+            data-id="filter-seo"
+          >
+            SEO
+          </button>
+          <button 
+            class="filter-btn px-6 py-3 rounded-full font-medium transition-all duration-300 bg-gray-100 text-gray-600 hover:bg-gray-200" 
+            data-filter="social-media"
+            data-id="filter-social"
+          >
+            Social Media
+          </button>
+          <button 
+            class="filter-btn px-6 py-3 rounded-full font-medium transition-all duration-300 bg-gray-100 text-gray-600 hover:bg-gray-200" 
+            data-filter="ppc"
+            data-id="filter-ppc"
+          >
+            PPC Campaigns
+          </button>
+          <button 
+            class="filter-btn px-6 py-3 rounded-full font-medium transition-all duration-300 bg-gray-100 text-gray-600 hover:bg-gray-200" 
+            data-filter="content"
+            data-id="filter-content"
+          >
+            Content Marketing
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Portfolio Grid -->
+    <section class="py-20 bg-gray-50" data-id="portfolio-grid-section">
+      <div class="container mx-auto px-6 lg:px-8">
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8" data-id="portfolio-grid">
+          
+          <!-- Project 1: E-commerce Redesign -->
+          <div class="portfolio-item group cursor-pointer transform hover:scale-105 transition-all duration-300" data-category="web-design seo" data-id="project-1">
+            <div class="bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-2xl transition-all duration-300" data-id="project-1-card">
+              <div class="relative overflow-hidden" data-id="project-1-image-container">
+                <img 
+                  src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&h=500" 
+                  alt="E-commerce Website Redesign" 
+                  class="w-full h-64 object-cover group-hover:scale-110 transition-transform duration-500"
+                  data-id="project-1-image"
+                >
+                <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300" data-id="project-1-overlay">
+                  <div class="absolute bottom-6 left-6 right-6" data-id="project-1-overlay-content">
+                    <button class="w-full bg-white/20 backdrop-blur-sm text-white border border-white/30 px-6 py-3 rounded-xl font-medium hover:bg-white/30 transition-colors" data-id="project-1-view-btn">
+                      <i data-lucide="eye" class="w-4 h-4 inline mr-2" data-id="project-1-eye-icon"></i>
+                      View Case Study
+                    </button>
+                  </div>
+                </div>
+              </div>
+              <div class="p-8" data-id="project-1-content">
+                <div class="flex flex-wrap gap-2 mb-4" data-id="project-1-tags">
+                  <span class="text-xs bg-primary-100 text-primary-600 px-3 py-1 rounded-full font-medium" data-id="project-1-tag-1">Web Design</span>
+                  <span class="text-xs bg-accent-100 text-accent-600 px-3 py-1 rounded-full font-medium" data-id="project-1-tag-2">SEO</span>
+                  <span class="text-xs bg-secondary-100 text-secondary-600 px-3 py-1 rounded-full font-medium" data-id="project-1-tag-3">UX/UI</span>
+                </div>
+                <h3 class="text-2xl font-bold text-gray-900 mb-3 group-hover:text-primary-500 transition-colors" data-id="project-1-title">TechStore E-commerce Redesign</h3>
+                <p class="text-gray-600 mb-6 leading-relaxed" data-id="project-1-description">
+                  Complete website redesign and optimization resulting in 150% increase in conversions, improved user experience, and enhanced mobile responsiveness.
+                </p>
+                <div class="space-y-3" data-id="project-1-stats">
+                  <div class="flex items-center justify-between text-sm" data-id="project-1-stat-1">
+                    <span class="text-gray-500" data-id="project-1-stat-1-label">Traffic Increase</span>
+                    <span class="font-semibold text-primary-500" data-id="project-1-stat-1-value">+245%</span>
+                  </div>
+                  <div class="flex items-center justify-between text-sm" data-id="project-1-stat-2">
+                    <span class="text-gray-500" data-id="project-1-stat-2-label">Conversion Rate</span>
+                    <span class="font-semibold text-primary-500" data-id="project-1-stat-2-value">+150%</span>
+                  </div>
+                  <div class="flex items-center justify-between text-sm" data-id="project-1-stat-3">
+                    <span class="text-gray-500" data-id="project-1-stat-3-label">Project Duration</span>
+                    <span class="font-semibold text-gray-700" data-id="project-1-stat-3-value">8 weeks</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 2: Social Media Campaign -->
+          <div class="portfolio-item group cursor-pointer transform hover:scale-105 transition-all duration-300" data-category="social-media content" data-id="project-2">
+            <div class="bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-2xl transition-all duration-300" data-id="project-2-card">
+              <div class="relative overflow-hidden" data-id="project-2-image-container">
+                <img 
+                  src="https://images.unsplash.com/photo-1611224923853-80b023f02d71?auto=format&fit=crop&w=800&h=500" 
+                  alt="Social Media Campaign" 
+                  class="w-full h-64 object-cover group-hover:scale-110 transition-transform duration-500"
+                  data-id="project-2-image"
+                >
+                <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300" data-id="project-2-overlay">
+                  <div class="absolute bottom-6 left-6 right-6" data-id="project-2-overlay-content">
+                    <button class="w-full bg-white/20 backdrop-blur-sm text-white border border-white/30 px-6 py-3 rounded-xl font-medium hover:bg-white/30 transition-colors" data-id="project-2-view-btn">
+                      <i data-lucide="eye" class="w-4 h-4 inline mr-2" data-id="project-2-eye-icon"></i>
+                      View Case Study
+                    </button>
+                  </div>
+                </div>
+              </div>
+              <div class="p-8" data-id="project-2-content">
+                <div class="flex flex-wrap gap-2 mb-4" data-id="project-2-tags">
+                  <span class="text-xs bg-secondary-100 text-secondary-600 px-3 py-1 rounded-full font-medium" data-id="project-2-tag-1">Social Media</span>
+                  <span class="text-xs bg-accent-100 text-accent-600 px-3 py-1 rounded-full font-medium" data-id="project-2-tag-2">Content Marketing</span>
+                </div>
+                <h3 class="text-2xl font-bold text-gray-900 mb-3 group-hover:text-primary-500 transition-colors" data-id="project-2-title">Fashion Forward Brand Campaign</h3>
+                <p class="text-gray-600 mb-6 leading-relaxed" data-id="project-2-description">
+                  Multi-platform social media strategy that increased brand awareness by 300% and drove significant engagement across all channels.
+                </p>
+                <div class="space-y-3" data-id="project-2-stats">
+                  <div class="flex items-center justify-between text-sm" data-id="project-2-stat-1">
+                    <span class="text-gray-500" data-id="project-2-stat-1-label">Reach Increase</span>
+                    <span class="font-semibold text-secondary-500" data-id="project-2-stat-1-value">+300%</span>
+                  </div>
+                  <div class="flex items-center justify-between text-sm" data-id="project-2-stat-2">
+                    <span class="text-gray-500" data-id="project-2-stat-2-label">Engagement Rate</span>
+                    <span class="font-semibold text-secondary-500" data-id="project-2-stat-2-value">+185%</span>
+                  </div>
+                  <div class="flex items-center justify-between text-sm" data-id="project-2-stat-3">
+                    <span class="text-gray-500" data-id="project-2-stat-3-label">Project Duration</span>
+                    <span class="font-semibold text-gray-700" data-id="project-2-stat-3-value">6 months</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 3: PPC Campaign -->
+          <div class="portfolio-item group cursor-pointer transform hover:scale-105 transition-all duration-300" data-category="ppc seo" data-id="project-3">
+            <div class="bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-2xl transition-all duration-300" data-id="project-3-card">
+              <div class="relative overflow-hidden" data-id="project-3-image-container">
+                <img 
+                  src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=800&h=500" 
+                  alt="PPC Campaign Dashboard" 
+                  class="w-full h-64 object-cover group-hover:scale-110 transition-transform duration-500"
+                  data-id="project-3-image"
+                >
+                <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300" data-id="project-3-overlay">
+                  <div class="absolute bottom-6 left-6 right-6" data-id="project-3-overlay-content">
+                    <button class="w-full bg-white/20 backdrop-blur-sm text-white border border-white/30 px-6 py-3 rounded-xl font-medium hover:bg-white/30 transition-colors" data-id="project-3-view-btn">
+                      <i data-lucide="eye" class="w-4 h-4 inline mr-2" data-id="project-3-eye-icon"></i>
+                      View Case Study
+                    </button>
+                  </div>
+                </div>
+              </div>
+              <div class="p-8" data-id="project-3-content">
+                <div class="flex flex-wrap gap-2 mb-4" data-id="project-3-tags">
+                  <span class="text-xs bg-accent-100 text-accent-600 px-3 py-1 rounded-full font-medium" data-id="project-3-tag-1">PPC</span>
+                  <span class="text-xs bg-primary-100 text-primary-600 px-3 py-1 rounded-full font-medium" data-id="project-3-tag-2">SEO</span>
+                  <span class="text-xs bg-secondary-100 text-secondary-600 px-3 py-1 rounded-full font-medium" data-id="project-3-tag-3">Analytics</span>
+                </div>
+                <h3 class="text-2xl font-bold text-gray-900 mb-3 group-hover:text-primary-500 transition-colors" data-id="project-3-title">Legal Partners Lead Generation</h3>
+                <p class="text-gray-600 mb-6 leading-relaxed" data-id="project-3-description">
+                  Integrated PPC and SEO strategy generating 500+ qualified leads with 40% cost reduction and improved conversion rates.
+                </p>
+                <div class="space-y-3" data-id="project-3-stats">
+                  <div class="flex items-center justify-between text-sm" data-id="project-3-stat-1">
+                    <span class="text-gray-500" data-id="project-3-stat-1-label">Qualified Leads</span>
+                    <span class="font-semibold text-accent-500" data-id="project-3-stat-1-value">500+</span>
+                  </div>
+                  <div class="flex items-center justify-between text-sm" data-id="project-3-stat-2">
+                    <span class="text-gray-500" data-id="project-3-stat-2-label">Cost Reduction</span>
+                    <span class="font-semibold text-accent-500" data-id="project-3-stat-2-value">-40%</span>
+                  </div>
+                  <div class="flex items-center justify-between text-sm" data-id="project-3-stat-3">
+                    <span class="text-gray-500" data-id="project-3-stat-3-label">Project Duration</span>
+                    <span class="font-semibold text-gray-700" data-id="project-3-stat-3-value">4 months</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 4: Restaurant Website -->
+          <div class="portfolio-item group cursor-pointer transform hover:scale-105 transition-all duration-300" data-category="web-design" data-id="project-4">
+            <div class="bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-2xl transition-all duration-300" data-id="project-4-card">
+              <div class="relative overflow-hidden" data-id="project-4-image-container">
+                <img 
+                  src="https://images.unsplash.com/photo-1586953208448-b95a79798f07?auto=format&fit=crop&w=800&h=500" 
+                  alt="Restaurant Website" 
+                  class="w-full h-64 object-cover group-hover:scale-110 transition-transform duration-500"
+                  data-id="project-4-image"
+                >
+                <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300" data-id="project-4-overlay">
+                  <div class="absolute bottom-6 left-6 right-6" data-id="project-4-overlay-content">
+                    <button class="w-full bg-white/20 backdrop-blur-sm text-white border border-white/30 px-6 py-3 rounded-xl font-medium hover:bg-white/30 transition-colors" data-id="project-4-view-btn">
+                      <i data-lucide="eye" class="w-4 h-4 inline mr-2" data-id="project-4-eye-icon"></i>
+                      View Case Study
+                    </button>
+                  </div>
+                </div>
+              </div>
+              <div class="p-8" data-id="project-4-content">
+                <div class="flex flex-wrap gap-2 mb-4" data-id="project-4-tags">
+                  <span class="text-xs bg-primary-100 text-primary-600 px-3 py-1 rounded-full font-medium" data-id="project-4-tag-1">Web Design</span>
+                  <span class="text-xs bg-accent-100 text-accent-600 px-3 py-1 rounded-full font-medium" data-id="project-4-tag-2">E-commerce</span>
+                </div>
+                <h3 class="text-2xl font-bold text-gray-900 mb-3 group-hover:text-primary-500 transition-colors" data-id="project-4-title">Bella Vista Restaurant Website</h3>
+                <p class="text-gray-600 mb-6 leading-relaxed" data-id="project-4-description">
+                  Modern restaurant website with integrated online ordering system, increasing online orders by 200% and improving customer experience.
+                </p>
+                <div class="space-y-3" data-id="project-4-stats">
+                  <div class="flex items-center justify-between text-sm" data-id="project-4-stat-1">
+                    <span class="text-gray-500" data-id="project-4-stat-1-label">Online Orders</span>
+                    <span class="font-semibold text-primary-500" data-id="project-4-stat-1-value">+200%</span>
+                  </div>
+                  <div class="flex items-center justify-between text-sm" data-id="project-4-stat-2">
+                    <span class="text-gray-500" data-id="project-4-stat-2-label">Mobile Experience</span>
+                    <span class="font-semibold text-primary-500" data-id="project-4-stat-2-value">Optimized</span>
+                  </div>
+                  <div class="flex items-center justify-between text-sm" data-id="project-4-stat-3">
+                    <span class="text-gray-500" data-id="project-4-stat-3-label">Project Duration</span>
+                    <span class="font-semibold text-gray-700" data-id="project-4-stat-3-value">6 weeks</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 5: Local SEO -->
+          <div class="portfolio-item group cursor-pointer transform hover:scale-105 transition-all duration-300" data-category="seo" data-id="project-5">
+            <div class="bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-2xl transition-all duration-300" data-id="project-5-card">
+              <div class="relative overflow-hidden" data-id="project-5-image-container">
+                <img 
+                  src="https://images.unsplash.com/photo-1432888622747-4eb9a8efeb07?auto=format&fit=crop&w=800&h=500" 
+                  alt="SEO Analytics" 
+                  class="w-full h-64 object-cover group-hover:scale-110 transition-transform duration-500"
+                  data-id="project-5-image"
+                >
+                <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300" data-id="project-5-overlay">
+                  <div class="absolute bottom-6 left-6 right-6" data-id="project-5-overlay-content">
+                    <button class="w-full bg-white/20 backdrop-blur-sm text-white border border-white/30 px-6 py-3 rounded-xl font-medium hover:bg-white/30 transition-colors" data-id="project-5-view-btn">
+                      <i data-lucide="eye" class="w-4 h-4 inline mr-2" data-id="project-5-eye-icon"></i>
+                      View Case Study
+                    </button>
+                  </div>
+                </div>
+              </div>
+              <div class="p-8" data-id="project-5-content">
+                <div class="flex flex-wrap gap-2 mb-4" data-id="project-5-tags">
+                  <span class="text-xs bg-accent-100 text-accent-600 px-3 py-1 rounded-full font-medium" data-id="project-5-tag-1">Local SEO</span>
+                  <span class="text-xs bg-primary-100 text-primary-600 px-3 py-1 rounded-full font-medium" data-id="project-5-tag-2">Analytics</span>
+                </div>
+                <h3 class="text-2xl font-bold text-gray-900 mb-3 group-hover:text-primary-500 transition-colors" data-id="project-5-title">Home Services Co. Local SEO</h3>
+                <p class="text-gray-600 mb-6 leading-relaxed" data-id="project-5-description">
+                  Local SEO optimization resulting in #1 rankings for 15+ keywords and 400% traffic increase with improved local visibility.
+                </p>
+                <div class="space-y-3" data-id="project-5-stats">
+                  <div class="flex items-center justify-between text-sm" data-id="project-5-stat-1">
+                    <span class="text-gray-500" data-id="project-5-stat-1-label">Traffic Increase</span>
+                    <span class="font-semibold text-accent-500" data-id="project-5-stat-1-value">+400%</span>
+                  </div>
+                  <div class="flex items-center justify-between text-sm" data-id="project-5-stat-2">
+                    <span class="text-gray-500" data-id="project-5-stat-2-label">Top Rankings</span>
+                    <span class="font-semibold text-accent-500" data-id="project-5-stat-2-value">15+ Keywords</span>
+                  </div>
+                  <div class="flex items-center justify-between text-sm" data-id="project-5-stat-3">
+                    <span class="text-gray-500" data-id="project-5-stat-3-label">Project Duration</span>
+                    <span class="font-semibold text-gray-700" data-id="project-5-stat-3-value">3 months</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 6: Social Commerce -->
+          <div class="portfolio-item group cursor-pointer transform hover:scale-105 transition-all duration-300" data-category="social-media ppc" data-id="project-6">
+            <div class="bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-2xl transition-all duration-300" data-id="project-6-card">
+              <div class="relative overflow-hidden" data-id="project-6-image-container">
+                <img 
+                  src="https://images.unsplash.com/photo-1563013544-824ae1b704d3?auto=format&fit=crop&w=800&h=500" 
+                  alt="Social Commerce Campaign" 
+                  class="w-full h-64 object-cover group-hover:scale-110 transition-transform duration-500"
+                  data-id="project-6-image"
+                >
+                <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300" data-id="project-6-overlay">
+                  <div class="absolute bottom-6 left-6 right-6" data-id="project-6-overlay-content">
+                    <button class="w-full bg-white/20 backdrop-blur-sm text-white border border-white/30 px-6 py-3 rounded-xl font-medium hover:bg-white/30 transition-colors" data-id="project-6-view-btn">
+                      <i data-lucide="eye" class="w-4 h-4 inline mr-2" data-id="project-6-eye-icon"></i>
+                      View Case Study
+                    </button>
+                  </div>
+                </div>
+              </div>
+              <div class="p-8" data-id="project-6-content">
+                <div class="flex flex-wrap gap-2 mb-4" data-id="project-6-tags">
+                  <span class="text-xs bg-secondary-100 text-secondary-600 px-3 py-1 rounded-full font-medium" data-id="project-6-tag-1">Social Media</span>
+                  <span class="text-xs bg-accent-100 text-accent-600 px-3 py-1 rounded-full font-medium" data-id="project-6-tag-2">PPC</span>
+                  <span class="text-xs bg-primary-100 text-primary-600 px-3 py-1 rounded-full font-medium" data-id="project-6-tag-3">E-commerce</span>
+                </div>
+                <h3 class="text-2xl font-bold text-gray-900 mb-3 group-hover:text-primary-500 transition-colors" data-id="project-6-title">Beauty Brand Social Commerce</h3>
+                <p class="text-gray-600 mb-6 leading-relaxed" data-id="project-6-description">
+                  Integrated social media and paid advertising campaign driving $2M in revenue in the first quarter with exceptional ROI.
+                </p>
+                <div class="space-y-3" data-id="project-6-stats">
+                  <div class="flex items-center justify-between text-sm" data-id="project-6-stat-1">
+                    <span class="text-gray-500" data-id="project-6-stat-1-label">Revenue Generated</span>
+                    <span class="font-semibold text-secondary-500" data-id="project-6-stat-1-value">$2M+</span>
+                  </div>
+                  <div class="flex items-center justify-between text-sm" data-id="project-6-stat-2">
+                    <span class="text-gray-500" data-id="project-6-stat-2-label">ROI</span>
+                    <span class="font-semibold text-secondary-500" data-id="project-6-stat-2-value">450%</span>
+                  </div>
+                  <div class="flex items-center justify-between text-sm" data-id="project-6-stat-3">
+                    <span class="text-gray-500" data-id="project-6-stat-3-label">Project Duration</span>
+                    <span class="font-semibold text-gray-700" data-id="project-6-stat-3-value">3 months</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Load More Button -->
+        <div class="text-center mt-12" data-id="portfolio-load-more">
+          <button class="px-8 py-4 bg-gradient-to-r from-primary-500 to-secondary-500 text-white font-semibold rounded-2xl hover:shadow-2xl hover:scale-105 transition-all duration-300" data-id="load-more-btn">
+            Load More Projects
+            <i data-lucide="chevron-down" class="ml-2 w-5 h-5" data-id="load-more-icon"></i>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Results Overview -->
+    <section class="py-20 bg-white" data-id="results-section">
+      <div class="container mx-auto px-6 lg:px-8">
+        <div class="text-center mb-16" data-id="results-header">
+          <h2 class="text-3xl lg:text-5xl font-bold text-gray-900 mb-6" data-id="results-title">
+            Proven <span class="text-primary-500">Results</span> That Matter
+          </h2>
+          <p class="text-xl text-gray-600 max-w-3xl mx-auto" data-id="results-subtitle">
+            Numbers don't lie - see the measurable impact we've made for our clients across all industries
+          </p>
+        </div>
+
+        <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8" data-id="results-grid">
+          <div class="text-center group hover:scale-105 transition-transform duration-300" data-id="result-1">
+            <div class="w-20 h-20 bg-gradient-to-br from-primary-500 to-primary-600 rounded-2xl flex items-center justify-center mx-auto mb-6 group-hover:shadow-xl transition-shadow" data-id="result-1-icon-bg">
+              <i data-lucide="folder-check" class="w-10 h-10 text-white" data-id="result-1-icon"></i>
+            </div>
+            <div class="text-4xl lg:text-5xl font-bold text-primary-500 mb-2" data-id="result-1-number">500+</div>
+            <div class="text-gray-600 font-medium" data-id="result-1-label">Projects Completed</div>
+          </div>
+          <div class="text-center group hover:scale-105 transition-transform duration-300" data-id="result-2">
+            <div class="w-20 h-20 bg-gradient-to-br from-secondary-500 to-secondary-600 rounded-2xl flex items-center justify-center mx-auto mb-6 group-hover:shadow-xl transition-shadow" data-id="result-2-icon-bg">
+              <i data-lucide="trending-up" class="w-10 h-10 text-white" data-id="result-2-icon"></i>
+            </div>
+            <div class="text-4xl lg:text-5xl font-bold text-secondary-500 mb-2" data-id="result-2-number">250%</div>
+            <div class="text-gray-600 font-medium" data-id="result-2-label">Average ROI Increase</div>
+          </div>
+          <div class="text-center group hover:scale-105 transition-transform duration-300" data-id="result-3">
+            <div class="w-20 h-20 bg-gradient-to-br from-accent-500 to-accent-600 rounded-2xl flex items-center justify-center mx-auto mb-6 group-hover:shadow-xl transition-shadow" data-id="result-3-icon-bg">
+              <i data-lucide="heart" class="w-10 h-10 text-white" data-id="result-3-icon"></i>
+            </div>
+            <div class="text-4xl lg:text-5xl font-bold text-accent-500 mb-2" data-id="result-3-number">98%</div>
+            <div class="text-gray-600 font-medium" data-id="result-3-label">Client Satisfaction</div>
+          </div>
+          <div class="text-center group hover:scale-105 transition-transform duration-300" data-id="result-4">
+            <div class="w-20 h-20 bg-gradient-to-br from-primary-500 to-secondary-500 rounded-2xl flex items-center justify-center mx-auto mb-6 group-hover:shadow-xl transition-shadow" data-id="result-4-icon-bg">
+              <i data-lucide="users" class="w-10 h-10 text-white" data-id="result-4-icon"></i>
+            </div>
+            <div class="text-4xl lg:text-5xl font-bold text-primary-500 mb-2" data-id="result-4-number">5M+</div>
+            <div class="text-gray-600 font-medium" data-id="result-4-label">Total Leads Generated</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-20 bg-gradient-to-r from-primary-500 via-secondary-500 to-accent-500 relative overflow-hidden" data-id="portfolio-cta">
+      <!-- Background Elements -->
+      <div class="absolute inset-0 opacity-10" data-id="cta-bg-elements">
+        <div class="absolute top-10 left-10 w-32 h-32 bg-white rounded-full animate-pulse-slow" data-id="cta-bg-1"></div>
+        <div class="absolute top-40 right-20 w-24 h-24 bg-white rounded-full animate-bounce-slow" data-id="cta-bg-2"></div>
+        <div class="absolute bottom-20 left-1/3 w-20 h-20 bg-white rounded-full animate-pulse-slow" data-id="cta-bg-3"></div>
+      </div>
+
+      <div class="container mx-auto px-6 lg:px-8 relative z-10 text-center">
+        <div class="max-w-4xl mx-auto" data-id="cta-content">
+          <h2 class="text-3xl lg:text-5xl font-bold text-white mb-6" data-id="cta-title">
+            Ready to Be Our Next <span class="text-yellow-300">Success Story</span>?
+          </h2>
+          <p class="text-xl text-white/90 mb-8 max-w-3xl mx-auto leading-relaxed" data-id="cta-subtitle">
+            Let's create something amazing together and achieve results that exceed your expectations. 
+            Get your free consultation today and discover how we can transform your digital presence.
+          </p>
+          
+          <div class="flex flex-col sm:flex-row gap-4 justify-center" data-id="cta-buttons">
+            <a 
+              href="contact.html" 
+              class="group inline-flex items-center px-8 py-4 bg-white text-primary-600 font-semibold rounded-2xl hover:bg-gray-50 hover:shadow-2xl hover:scale-105 transition-all duration-300"
+              data-id="cta-primary"
+            >
+              <span data-id="cta-primary-text">Start Your Project</span>
+              <i data-lucide="arrow-right" class="ml-2 w-5 h-5 group-hover:translate-x-1 transition-transform" data-id="cta-primary-arrow"></i>
+            </a>
+            <a 
+              href="tel:+1234567890" 
+              class="inline-flex items-center px-8 py-4 border-2 border-white text-white font-semibold rounded-2xl hover:bg-white hover:text-primary-600 transition-all duration-300"
+              data-id="cta-secondary"
+            >
+              <i data-lucide="phone" class="mr-2 w-5 h-5" data-id="cta-phone-icon"></i>
+              <span data-id="cta-secondary-text">Call Now</span>
+            </a>
+          </div>
+
+          <!-- Trust Indicators -->
+          <div class="flex flex-wrap justify-center items-center gap-8 mt-12 pt-8 border-t border-white/20" data-id="cta-trust-indicators">
+            <div class="flex items-center text-white/80" data-id="trust-1">
+              <i data-lucide="shield-check" class="w-6 h-6 mr-2" data-id="trust-1-icon"></i>
+              <span class="font-medium" data-id="trust-1-text">100% Satisfaction Guaranteed</span>
+            </div>
+            <div class="flex items-center text-white/80" data-id="trust-2">
+              <i data-lucide="clock" class="w-6 h-6 mr-2" data-id="trust-2-icon"></i>
+              <span class="font-medium" data-id="trust-2-text">Free 30-Day Trial</span>
+            </div>
+            <div class="flex items-center text-white/80" data-id="trust-3">
+              <i data-lucide="award" class="w-6 h-6 mr-2" data-id="trust-3-icon"></i>
+              <span class="font-medium" data-id="trust-3-text">Award-Winning Team</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="footer-container" data-source="components/footer.html"></div>
+
+  <!-- Back to Top Button -->
+  <button 
+    id="back-to-top" 
+    class="fixed bottom-8 right-8 w-12 h-12 bg-primary-500 text-white rounded-full shadow-lg hover:bg-primary-600 hover:shadow-xl transition-all duration-300 opacity-0 invisible z-40"
+    data-id="back-to-top"
+  >
+    <i data-lucide="chevron-up" class="w-6 h-6 mx-auto" data-id="back-to-top-icon"></i>
+  </button>
+
+  <script type="module">
+    import { loadComponent } from './scripts/components/loader.js';
+    import { initializeAnimations } from './scripts/animations.js';
+    
+    // Load shared components
+    await loadComponent('#navbar-container');
+    await loadComponent('#footer-container');
+    
+    // Initialize icons and animations
+    lucide.createIcons();
+    initializeAnimations();
+
+    // Portfolio filtering functionality
+    const filterButtons = document.querySelectorAll('.filter-btn');
+    const portfolioItems = document.querySelectorAll('.portfolio-item');
+
+    filterButtons.forEach(button => {
+      button.addEventListener('click', () => {
+        // Update active button
+        filterButtons.forEach(btn => {
+          btn.classList.remove('active', 'bg-primary-500', 'text-white');
+          btn.classList.add('bg-gray-100', 'text-gray-600', 'hover:bg-gray-200');
+        });
+        
+        button.classList.remove('bg-gray-100', 'text-gray-600', 'hover:bg-gray-200');
+        button.classList.add('active', 'bg-primary-500', 'text-white');
+
+        // Filter portfolio items with smooth animation
+        const filter = button.getAttribute('data-filter');
+        
+        portfolioItems.forEach((item, index) => {
+          const shouldShow = filter === 'all' || item.getAttribute('data-category').includes(filter);
+          
+          if (shouldShow) {
+            item.style.display = 'block';
+            item.style.opacity = '0';
+            item.style.transform = 'translateY(20px)';
+            
+            setTimeout(() => {
+              item.style.opacity = '1';
+              item.style.transform = 'translateY(0)';
+            }, index * 50);
+          } else {
+            item.style.opacity = '0';
+            item.style.transform = 'translateY(20px)';
+            setTimeout(() => {
+              item.style.display = 'none';
+            }, 300);
+          }
+        });
+      });
+    });
+
+    // Back to top functionality
+    const backToTopBtn = document.getElementById('back-to-top');
+    
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 300) {
+        backToTopBtn.classList.remove('opacity-0', 'invisible');
+        backToTopBtn.classList.add('opacity-100', 'visible');
+      } else {
+        backToTopBtn.classList.add('opacity-0', 'invisible');
+        backToTopBtn.classList.remove('opacity-100', 'visible');
+      }
+    });
+
+    backToTopBtn.addEventListener('click', () => {
+      window.scrollTo({
+        top: 0,
+        behavior: 'smooth'
+      });
+    });
+
+    // Counter animation for results
+    const observerOptions = {
+      threshold: 0.5,
+      rootMargin: '0px 0px -100px 0px'
+    };
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          const counters = entry.target.querySelectorAll('[data-id*="result-"][data-id*="-number"]');
+          counters.forEach(counter => {
+            const target = counter.textContent;
+            const isPercentage = target.includes('%');
+            const isPlus = target.includes('+');
+            const isMillion = target.includes('M');
+            
+            let num = parseInt(target.replace(/[^\d]/g, ''));
+            let current = 0;
+            const increment = num / 50;
+            
+            const timer = setInterval(() => {
+              current += increment;
+              if (current >= num) {
+                current = num;
+                clearInterval(timer);
+              }
+              
+              let displayValue = Math.floor(current);
+              if (isMillion) displayValue = Math.floor(current / 100) / 10 + 'M';
+              if (isPercentage) displayValue += '%';
+              if (isPlus && !isMillion) displayValue += '+';
+              
+              counter.textContent = displayValue;
+            }, 30);
+          });
+          
+          observer.unobserve(entry.target);
+        }
+      });
+    }, observerOptions);
+
+    // Observe results section
+    const resultsSection = document.querySelector('[data-id="results-section"]');
+    if (resultsSection) {
+      observer.observe(resultsSection);
+    }
+
+    // Enhanced project card interactions
+    portfolioItems.forEach(item => {
+      const card = item.querySelector('[data-id*="-card"]');
+      const viewBtn = item.querySelector('[data-id*="-view-btn"]');
+      
+      if (viewBtn) {
+        viewBtn.addEventListener('click', (e) => {
+          e.preventDefault();
+          e.stopPropagation();
+          
+          // Create modal or redirect to case study
+          alert('Case study coming soon! This would open a detailed project view.');
+        });
+      }
+    });
+
+    // Load more functionality
+    const loadMoreBtn = document.querySelector('[data-id="load-more-btn"]');
+    if (loadMoreBtn) {
+      loadMoreBtn.addEventListener('click', () => {
+        loadMoreBtn.innerHTML = '<i data-lucide="loader-2" class="w-5 h-5 mr-2 animate-spin"></i>Loading...';
+        
+        setTimeout(() => {
+          loadMoreBtn.innerHTML = 'No More Projects<i data-lucide="check" class="ml-2 w-5 h-5"></i>';
+          loadMoreBtn.disabled = true;
+          loadMoreBtn.classList.add('opacity-50', 'cursor-not-allowed');
+          lucide.createIcons();
+        }, 1500);
+      });
+    }
+
+    // Sticky filter bar scroll effect
+    const filterSection = document.querySelector('[data-id="portfolio-filters"]');
+    let lastScrollY = window.scrollY;
+
+    window.addEventListener('scroll', () => {
+      const currentScrollY = window.scrollY;
+      
+      if (currentScrollY > lastScrollY && currentScrollY > 100) {
+        // Scrolling down
+        filterSection.style.transform = 'translateY(-100%)';
+      } else {
+        // Scrolling up
+        filterSection.style.transform = 'translateY(0)';
+      }
+      
+      lastScrollY = currentScrollY;
+    });
+  </script>
+</body>
+</html>
